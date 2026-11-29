@@ -1529,6 +1529,14 @@
   --newtone-font-code-variation: normal;
   --newtone-font-code-feature: normal;
   --newtone-font-code-style: normal;
+  --newtone-font-logo-family: "Rethink Sans", ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --newtone-font-logo-weight-regular: 400;
+  --newtone-font-logo-weight-medium: 500;
+  --newtone-font-logo-weight-semibold: 600;
+  --newtone-font-logo-weight-bold: 700;
+  --newtone-font-logo-variation: normal;
+  --newtone-font-logo-feature: normal;
+  --newtone-font-logo-style: normal;
   --newtone-font-source: "https://fonts.googleapis.com/css2?family=Anonymous+Pro:ital,wght@0,400;0,700;1,400;1,700&family=Rethink+Sans:ital,wght@0,400..800;1,400..800&display=swap";
 
   /* icon */
@@ -1773,7 +1781,7 @@
   --newtone-checkbox-group-option-disabled-text: var(--newtone-role-text-disabled);
   --newtone-checkbox-group-box-size: 20px;
   --newtone-checkbox-group-box-fill: var(--newtone-role-text-accent);
-  --newtone-checkbox-group-focus-ring: var(--newtone-role-text-accent);
+  --newtone-checkbox-group-focus-ring: var(--newtone-focus-focus-ring);
 
   /* control */
   --newtone-control-gap: var(--newtone-space-2);
@@ -1915,7 +1923,10 @@
   --newtone-file-field-button-disabled-border: var(--newtone-role-divider-secondary);
   --newtone-file-field-radius: 999px;
   --newtone-file-field-input-text: var(--newtone-role-text-secondary);
-  --newtone-file-field-focus-ring: var(--newtone-role-text-accent);
+  --newtone-file-field-focus-ring: var(--newtone-focus-focus-ring);
+
+  /* focus */
+  --newtone-focus-focus-ring: var(--newtone-color-contrast-system-accent-26);
 
   /* framed-icon */
   --newtone-framed-icon-radius: var(--newtone-radius-md);
@@ -1925,6 +1936,14 @@
   /* gallery */
   --newtone-gallery-control-inset: var(--newtone-space-3);
   --newtone-gallery-tick-gap: var(--newtone-space-2);
+
+  /* here */
+  --newtone-here-text: var(--newtone-color-contrast-system-accent-26);
+  --newtone-here-border: var(--newtone-color-contrast-system-accent-26);
+
+  /* highlight */
+  --newtone-highlight-fill: var(--newtone-color-contrast-system-accent-8);
+  --newtone-highlight-text: var(--newtone-color-system-neutral-50);
 
   /* icon-link */
   --newtone-icon-link-radius: 999px;
@@ -1948,6 +1967,7 @@
   --newtone-link-standalone-pressed-text: var(--newtone-color-contrast-system-accent-48);
   --newtone-link-standalone-pressed-border: var(--newtone-color-contrast-system-accent-48);
   --newtone-link-standalone-focus-ring: var(--newtone-color-contrast-system-accent-22);
+  --newtone-link-plain-text: var(--newtone-color-contrast-system-accent-26);
 
   /* logo */
   --newtone-logo-primary-fill: var(--newtone-color-contrast-system-neutral-42);
@@ -2025,6 +2045,10 @@
   --newtone-navbar-bar-fill: var(--newtone-color-contrast-system-neutral-2);
   --newtone-navbar-bar-border: var(--newtone-role-divider-secondary);
 
+  /* notification */
+  --newtone-notification-fill: var(--newtone-color-contrast-system-accent-26);
+  --newtone-notification-text: var(--newtone-role-surface-primary);
+
   /* numbered-list */
   --newtone-numbered-list-gap: var(--newtone-space-2);
   --newtone-numbered-list-indent: var(--newtone-space-6);
@@ -2095,6 +2119,9 @@
   --newtone-selection-fill: var(--newtone-color-contrast-system-accent-8);
   --newtone-selection-text: var(--newtone-color-system-neutral-50);
   --newtone-selection-border: transparent;
+  --newtone-selection-mark-fill: var(--newtone-color-contrast-system-accent-26);
+  --newtone-selection-mark-text: var(--newtone-color-contrast-system-accent-26);
+  --newtone-selection-mark-border: var(--newtone-color-contrast-system-accent-26);
 
   /* signage */
   --newtone-signage-neutral-fill: var(--newtone-color-contrast-system-neutral-8);
@@ -2340,6 +2367,14 @@
   --newtone-text-code-variation: var(--newtone-font-code-variation);
   --newtone-text-code-style: var(--newtone-font-code-style);
   --newtone-text-code-feature: var(--newtone-font-code-feature);
+  --newtone-text-logo-family: var(--newtone-font-logo-family);
+  --newtone-text-logo-weight-regular: var(--newtone-font-logo-weight-regular);
+  --newtone-text-logo-weight-medium: var(--newtone-font-logo-weight-medium);
+  --newtone-text-logo-weight-semibold: var(--newtone-font-logo-weight-semibold);
+  --newtone-text-logo-weight-bold: var(--newtone-font-logo-weight-bold);
+  --newtone-text-logo-variation: var(--newtone-font-logo-variation);
+  --newtone-text-logo-style: var(--newtone-font-logo-style);
+  --newtone-text-logo-feature: var(--newtone-font-logo-feature);
 
   /* text-field */
   --newtone-text-field-gap: var(--newtone-space-2);
@@ -3906,7 +3941,7 @@
   --newtone-checkbox-group-option-text: var(--newtone-role-text-primary);
   --newtone-checkbox-group-option-disabled-text: var(--newtone-role-text-disabled);
   --newtone-checkbox-group-box-fill: var(--newtone-role-text-accent);
-  --newtone-checkbox-group-focus-ring: var(--newtone-role-text-accent);
+  --newtone-checkbox-group-focus-ring: var(--newtone-focus-focus-ring);
   --newtone-control-primary-rest-fill: transparent;
   --newtone-control-primary-rest-text: var(--newtone-color-contrast-system-neutral-30);
   --newtone-control-primary-rest-border: var(--newtone-color-contrast-system-neutral-6);
@@ -4002,9 +4037,14 @@
   --newtone-file-field-button-disabled-text: var(--newtone-role-text-disabled);
   --newtone-file-field-button-disabled-border: var(--newtone-role-divider-secondary);
   --newtone-file-field-input-text: var(--newtone-role-text-secondary);
-  --newtone-file-field-focus-ring: var(--newtone-role-text-accent);
+  --newtone-file-field-focus-ring: var(--newtone-focus-focus-ring);
+  --newtone-focus-focus-ring: var(--newtone-color-contrast-system-accent-24);
   --newtone-framed-icon-fill: var(--newtone-role-surface-secondary);
   --newtone-framed-icon-text: var(--newtone-role-text-accent);
+  --newtone-here-text: var(--newtone-color-contrast-system-accent-24);
+  --newtone-here-border: var(--newtone-color-contrast-system-accent-24);
+  --newtone-highlight-fill: var(--newtone-color-contrast-system-accent-6);
+  --newtone-highlight-text: var(--newtone-color-system-neutral-50);
   --newtone-icon-link-rest-text: var(--newtone-role-text-secondary);
   --newtone-icon-link-hover-text: var(--newtone-role-text-accent);
   --newtone-icon-link-focus-ring: var(--newtone-color-contrast-system-accent-20);
@@ -4022,6 +4062,7 @@
   --newtone-link-standalone-pressed-text: var(--newtone-color-contrast-system-accent-46);
   --newtone-link-standalone-pressed-border: var(--newtone-color-contrast-system-accent-46);
   --newtone-link-standalone-focus-ring: var(--newtone-color-contrast-system-accent-20);
+  --newtone-link-plain-text: var(--newtone-color-contrast-system-accent-24);
   --newtone-logo-primary-fill: var(--newtone-color-contrast-system-neutral-40);
   --newtone-logo-primary-text: transparent;
   --newtone-logo-primary-border: transparent;
@@ -4066,6 +4107,8 @@
   --newtone-navbar-link-here-focus-ring: var(--newtone-color-contrast-system-accent-20);
   --newtone-navbar-bar-fill: var(--newtone-color-contrast-system-neutral-0);
   --newtone-navbar-bar-border: var(--newtone-role-divider-secondary);
+  --newtone-notification-fill: var(--newtone-color-contrast-system-accent-24);
+  --newtone-notification-text: var(--newtone-role-surface-primary);
   --newtone-numbered-list-marker-text: var(--newtone-role-text-accent);
   --newtone-quick-action-rest-fill: var(--newtone-color-contrast-system-neutral-0);
   --newtone-quick-action-rest-text: var(--newtone-color-contrast-system-neutral-40);
@@ -4088,6 +4131,9 @@
   --newtone-selection-fill: var(--newtone-color-contrast-system-accent-6);
   --newtone-selection-text: var(--newtone-color-system-neutral-50);
   --newtone-selection-border: transparent;
+  --newtone-selection-mark-fill: var(--newtone-color-contrast-system-accent-24);
+  --newtone-selection-mark-text: var(--newtone-color-contrast-system-accent-24);
+  --newtone-selection-mark-border: var(--newtone-color-contrast-system-accent-24);
   --newtone-signage-neutral-fill: var(--newtone-color-contrast-system-neutral-6);
   --newtone-signage-neutral-text: var(--newtone-color-contrast-system-neutral-30);
   --newtone-signage-neutral-border: transparent;
@@ -4264,7 +4310,7 @@
   --newtone-checkbox-group-option-text: var(--newtone-role-text-primary);
   --newtone-checkbox-group-option-disabled-text: var(--newtone-role-text-disabled);
   --newtone-checkbox-group-box-fill: var(--newtone-role-text-accent);
-  --newtone-checkbox-group-focus-ring: var(--newtone-role-text-accent);
+  --newtone-checkbox-group-focus-ring: var(--newtone-focus-focus-ring);
   --newtone-control-primary-rest-fill: transparent;
   --newtone-control-primary-rest-text: var(--newtone-color-contrast-system-neutral-32);
   --newtone-control-primary-rest-border: var(--newtone-color-contrast-system-neutral-8);
@@ -4360,9 +4406,14 @@
   --newtone-file-field-button-disabled-text: var(--newtone-role-text-disabled);
   --newtone-file-field-button-disabled-border: var(--newtone-role-divider-secondary);
   --newtone-file-field-input-text: var(--newtone-role-text-secondary);
-  --newtone-file-field-focus-ring: var(--newtone-role-text-accent);
+  --newtone-file-field-focus-ring: var(--newtone-focus-focus-ring);
+  --newtone-focus-focus-ring: var(--newtone-color-contrast-system-accent-26);
   --newtone-framed-icon-fill: var(--newtone-role-surface-secondary);
   --newtone-framed-icon-text: var(--newtone-role-text-accent);
+  --newtone-here-text: var(--newtone-color-contrast-system-accent-26);
+  --newtone-here-border: var(--newtone-color-contrast-system-accent-26);
+  --newtone-highlight-fill: var(--newtone-color-contrast-system-accent-8);
+  --newtone-highlight-text: var(--newtone-color-system-neutral-50);
   --newtone-icon-link-rest-text: var(--newtone-role-text-secondary);
   --newtone-icon-link-hover-text: var(--newtone-role-text-accent);
   --newtone-icon-link-focus-ring: var(--newtone-color-contrast-system-accent-22);
@@ -4380,6 +4431,7 @@
   --newtone-link-standalone-pressed-text: var(--newtone-color-contrast-system-accent-48);
   --newtone-link-standalone-pressed-border: var(--newtone-color-contrast-system-accent-48);
   --newtone-link-standalone-focus-ring: var(--newtone-color-contrast-system-accent-22);
+  --newtone-link-plain-text: var(--newtone-color-contrast-system-accent-26);
   --newtone-logo-primary-fill: var(--newtone-color-contrast-system-neutral-42);
   --newtone-logo-primary-text: transparent;
   --newtone-logo-primary-border: transparent;
@@ -4424,6 +4476,8 @@
   --newtone-navbar-link-here-focus-ring: var(--newtone-color-contrast-system-accent-22);
   --newtone-navbar-bar-fill: var(--newtone-color-contrast-system-neutral-2);
   --newtone-navbar-bar-border: var(--newtone-role-divider-secondary);
+  --newtone-notification-fill: var(--newtone-color-contrast-system-accent-26);
+  --newtone-notification-text: var(--newtone-role-surface-primary);
   --newtone-numbered-list-marker-text: var(--newtone-role-text-accent);
   --newtone-quick-action-rest-fill: var(--newtone-color-contrast-system-neutral-2);
   --newtone-quick-action-rest-text: var(--newtone-color-contrast-system-neutral-42);
@@ -4446,6 +4500,9 @@
   --newtone-selection-fill: var(--newtone-color-contrast-system-accent-8);
   --newtone-selection-text: var(--newtone-color-system-neutral-50);
   --newtone-selection-border: transparent;
+  --newtone-selection-mark-fill: var(--newtone-color-contrast-system-accent-26);
+  --newtone-selection-mark-text: var(--newtone-color-contrast-system-accent-26);
+  --newtone-selection-mark-border: var(--newtone-color-contrast-system-accent-26);
   --newtone-signage-neutral-fill: var(--newtone-color-contrast-system-neutral-8);
   --newtone-signage-neutral-text: var(--newtone-color-contrast-system-neutral-32);
   --newtone-signage-neutral-border: transparent;
@@ -4622,7 +4679,7 @@
   --newtone-checkbox-group-option-text: var(--newtone-role-text-primary);
   --newtone-checkbox-group-option-disabled-text: var(--newtone-role-text-disabled);
   --newtone-checkbox-group-box-fill: var(--newtone-role-text-accent);
-  --newtone-checkbox-group-focus-ring: var(--newtone-role-text-accent);
+  --newtone-checkbox-group-focus-ring: var(--newtone-focus-focus-ring);
   --newtone-control-primary-rest-fill: transparent;
   --newtone-control-primary-rest-text: var(--newtone-color-contrast-system-neutral-34);
   --newtone-control-primary-rest-border: var(--newtone-color-contrast-system-neutral-10);
@@ -4718,9 +4775,14 @@
   --newtone-file-field-button-disabled-text: var(--newtone-role-text-disabled);
   --newtone-file-field-button-disabled-border: var(--newtone-role-divider-secondary);
   --newtone-file-field-input-text: var(--newtone-role-text-secondary);
-  --newtone-file-field-focus-ring: var(--newtone-role-text-accent);
+  --newtone-file-field-focus-ring: var(--newtone-focus-focus-ring);
+  --newtone-focus-focus-ring: var(--newtone-color-contrast-system-accent-28);
   --newtone-framed-icon-fill: var(--newtone-role-surface-secondary);
   --newtone-framed-icon-text: var(--newtone-role-text-accent);
+  --newtone-here-text: var(--newtone-color-contrast-system-accent-28);
+  --newtone-here-border: var(--newtone-color-contrast-system-accent-28);
+  --newtone-highlight-fill: var(--newtone-color-contrast-system-accent-10);
+  --newtone-highlight-text: var(--newtone-color-system-neutral-50);
   --newtone-icon-link-rest-text: var(--newtone-role-text-secondary);
   --newtone-icon-link-hover-text: var(--newtone-role-text-accent);
   --newtone-icon-link-focus-ring: var(--newtone-color-contrast-system-accent-24);
@@ -4738,6 +4800,7 @@
   --newtone-link-standalone-pressed-text: var(--newtone-color-contrast-system-accent-50);
   --newtone-link-standalone-pressed-border: var(--newtone-color-contrast-system-accent-50);
   --newtone-link-standalone-focus-ring: var(--newtone-color-contrast-system-accent-24);
+  --newtone-link-plain-text: var(--newtone-color-contrast-system-accent-28);
   --newtone-logo-primary-fill: var(--newtone-color-contrast-system-neutral-44);
   --newtone-logo-primary-text: transparent;
   --newtone-logo-primary-border: transparent;
@@ -4782,6 +4845,8 @@
   --newtone-navbar-link-here-focus-ring: var(--newtone-color-contrast-system-accent-24);
   --newtone-navbar-bar-fill: var(--newtone-color-contrast-system-neutral-4);
   --newtone-navbar-bar-border: var(--newtone-role-divider-secondary);
+  --newtone-notification-fill: var(--newtone-color-contrast-system-accent-28);
+  --newtone-notification-text: var(--newtone-role-surface-primary);
   --newtone-numbered-list-marker-text: var(--newtone-role-text-accent);
   --newtone-quick-action-rest-fill: var(--newtone-color-contrast-system-neutral-4);
   --newtone-quick-action-rest-text: var(--newtone-color-contrast-system-neutral-44);
@@ -4804,6 +4869,9 @@
   --newtone-selection-fill: var(--newtone-color-contrast-system-accent-10);
   --newtone-selection-text: var(--newtone-color-system-neutral-50);
   --newtone-selection-border: transparent;
+  --newtone-selection-mark-fill: var(--newtone-color-contrast-system-accent-28);
+  --newtone-selection-mark-text: var(--newtone-color-contrast-system-accent-28);
+  --newtone-selection-mark-border: var(--newtone-color-contrast-system-accent-28);
   --newtone-signage-neutral-fill: var(--newtone-color-contrast-system-neutral-10);
   --newtone-signage-neutral-text: var(--newtone-color-contrast-system-neutral-34);
   --newtone-signage-neutral-border: transparent;
@@ -4980,7 +5048,7 @@
   --newtone-checkbox-group-option-text: var(--newtone-role-text-primary);
   --newtone-checkbox-group-option-disabled-text: var(--newtone-role-text-disabled);
   --newtone-checkbox-group-box-fill: var(--newtone-role-text-accent);
-  --newtone-checkbox-group-focus-ring: var(--newtone-role-text-accent);
+  --newtone-checkbox-group-focus-ring: var(--newtone-focus-focus-ring);
   --newtone-control-primary-rest-fill: transparent;
   --newtone-control-primary-rest-text: var(--newtone-color-contrast-system-accent-30);
   --newtone-control-primary-rest-border: var(--newtone-color-contrast-system-accent-8);
@@ -5076,9 +5144,14 @@
   --newtone-file-field-button-disabled-text: var(--newtone-role-text-disabled);
   --newtone-file-field-button-disabled-border: var(--newtone-role-divider-secondary);
   --newtone-file-field-input-text: var(--newtone-role-text-secondary);
-  --newtone-file-field-focus-ring: var(--newtone-role-text-accent);
+  --newtone-file-field-focus-ring: var(--newtone-focus-focus-ring);
+  --newtone-focus-focus-ring: var(--newtone-color-contrast-system-support-30);
   --newtone-framed-icon-fill: var(--newtone-role-surface-secondary);
   --newtone-framed-icon-text: var(--newtone-role-text-accent);
+  --newtone-here-text: var(--newtone-color-contrast-system-support-30);
+  --newtone-here-border: var(--newtone-color-contrast-system-support-30);
+  --newtone-highlight-fill: var(--newtone-color-contrast-system-accent-12);
+  --newtone-highlight-text: var(--newtone-color-system-neutral-50);
   --newtone-icon-link-rest-text: var(--newtone-role-text-secondary);
   --newtone-icon-link-hover-text: var(--newtone-role-text-accent);
   --newtone-icon-link-focus-ring: var(--newtone-color-contrast-system-accent-24);
@@ -5096,6 +5169,7 @@
   --newtone-link-standalone-pressed-text: var(--newtone-color-contrast-system-accent-46);
   --newtone-link-standalone-pressed-border: var(--newtone-color-contrast-system-accent-46);
   --newtone-link-standalone-focus-ring: var(--newtone-color-contrast-system-accent-24);
+  --newtone-link-plain-text: var(--newtone-color-contrast-system-support-30);
   --newtone-logo-primary-fill: var(--newtone-color-contrast-system-neutral-46);
   --newtone-logo-primary-text: transparent;
   --newtone-logo-primary-border: transparent;
@@ -5140,6 +5214,8 @@
   --newtone-navbar-link-here-focus-ring: var(--newtone-color-contrast-system-accent-24);
   --newtone-navbar-bar-fill: var(--newtone-color-contrast-system-accent-6);
   --newtone-navbar-bar-border: var(--newtone-role-divider-secondary);
+  --newtone-notification-fill: var(--newtone-color-contrast-system-support-30);
+  --newtone-notification-text: var(--newtone-role-surface-primary);
   --newtone-numbered-list-marker-text: var(--newtone-role-text-accent);
   --newtone-quick-action-rest-fill: var(--newtone-color-contrast-system-accent-6);
   --newtone-quick-action-rest-text: var(--newtone-color-contrast-system-accent-40);
@@ -5162,6 +5238,9 @@
   --newtone-selection-fill: var(--newtone-color-contrast-system-accent-12);
   --newtone-selection-text: var(--newtone-color-system-neutral-50);
   --newtone-selection-border: transparent;
+  --newtone-selection-mark-fill: var(--newtone-color-contrast-system-support-30);
+  --newtone-selection-mark-text: var(--newtone-color-contrast-system-support-30);
+  --newtone-selection-mark-border: var(--newtone-color-contrast-system-support-30);
   --newtone-signage-neutral-fill: var(--newtone-color-contrast-system-neutral-10);
   --newtone-signage-neutral-text: var(--newtone-color-contrast-system-neutral-34);
   --newtone-signage-neutral-border: transparent;
@@ -5338,7 +5417,7 @@
   --newtone-checkbox-group-option-text: var(--newtone-role-text-primary);
   --newtone-checkbox-group-option-disabled-text: var(--newtone-role-text-disabled);
   --newtone-checkbox-group-box-fill: var(--newtone-role-text-accent);
-  --newtone-checkbox-group-focus-ring: var(--newtone-role-text-accent);
+  --newtone-checkbox-group-focus-ring: var(--newtone-focus-focus-ring);
   --newtone-control-primary-rest-fill: transparent;
   --newtone-control-primary-rest-text: var(--newtone-color-contrast-system-accent-32);
   --newtone-control-primary-rest-border: var(--newtone-color-contrast-system-accent-10);
@@ -5434,9 +5513,14 @@
   --newtone-file-field-button-disabled-text: var(--newtone-role-text-disabled);
   --newtone-file-field-button-disabled-border: var(--newtone-role-divider-secondary);
   --newtone-file-field-input-text: var(--newtone-role-text-secondary);
-  --newtone-file-field-focus-ring: var(--newtone-role-text-accent);
+  --newtone-file-field-focus-ring: var(--newtone-focus-focus-ring);
+  --newtone-focus-focus-ring: var(--newtone-color-contrast-system-support-32);
   --newtone-framed-icon-fill: var(--newtone-role-surface-secondary);
   --newtone-framed-icon-text: var(--newtone-role-text-accent);
+  --newtone-here-text: var(--newtone-color-contrast-system-support-32);
+  --newtone-here-border: var(--newtone-color-contrast-system-support-32);
+  --newtone-highlight-fill: var(--newtone-color-contrast-system-accent-14);
+  --newtone-highlight-text: var(--newtone-color-system-neutral-50);
   --newtone-icon-link-rest-text: var(--newtone-role-text-secondary);
   --newtone-icon-link-hover-text: var(--newtone-role-text-accent);
   --newtone-icon-link-focus-ring: var(--newtone-color-contrast-system-accent-26);
@@ -5454,6 +5538,7 @@
   --newtone-link-standalone-pressed-text: var(--newtone-color-contrast-system-accent-48);
   --newtone-link-standalone-pressed-border: var(--newtone-color-contrast-system-accent-48);
   --newtone-link-standalone-focus-ring: var(--newtone-color-contrast-system-accent-26);
+  --newtone-link-plain-text: var(--newtone-color-contrast-system-support-32);
   --newtone-logo-primary-fill: var(--newtone-color-contrast-system-neutral-48);
   --newtone-logo-primary-text: transparent;
   --newtone-logo-primary-border: transparent;
@@ -5498,6 +5583,8 @@
   --newtone-navbar-link-here-focus-ring: var(--newtone-color-contrast-system-accent-26);
   --newtone-navbar-bar-fill: var(--newtone-color-contrast-system-accent-8);
   --newtone-navbar-bar-border: var(--newtone-role-divider-secondary);
+  --newtone-notification-fill: var(--newtone-color-contrast-system-support-32);
+  --newtone-notification-text: var(--newtone-role-surface-primary);
   --newtone-numbered-list-marker-text: var(--newtone-role-text-accent);
   --newtone-quick-action-rest-fill: var(--newtone-color-contrast-system-accent-8);
   --newtone-quick-action-rest-text: var(--newtone-color-contrast-system-accent-42);
@@ -5520,6 +5607,9 @@
   --newtone-selection-fill: var(--newtone-color-contrast-system-accent-14);
   --newtone-selection-text: var(--newtone-color-system-neutral-50);
   --newtone-selection-border: transparent;
+  --newtone-selection-mark-fill: var(--newtone-color-contrast-system-support-32);
+  --newtone-selection-mark-text: var(--newtone-color-contrast-system-support-32);
+  --newtone-selection-mark-border: var(--newtone-color-contrast-system-support-32);
   --newtone-signage-neutral-fill: var(--newtone-color-contrast-system-neutral-12);
   --newtone-signage-neutral-text: var(--newtone-color-contrast-system-neutral-36);
   --newtone-signage-neutral-border: transparent;
@@ -5696,7 +5786,7 @@
   --newtone-checkbox-group-option-text: var(--newtone-role-text-primary);
   --newtone-checkbox-group-option-disabled-text: var(--newtone-role-text-disabled);
   --newtone-checkbox-group-box-fill: var(--newtone-role-text-accent);
-  --newtone-checkbox-group-focus-ring: var(--newtone-role-text-accent);
+  --newtone-checkbox-group-focus-ring: var(--newtone-focus-focus-ring);
   --newtone-control-primary-rest-fill: transparent;
   --newtone-control-primary-rest-text: var(--newtone-color-contrast-system-accent-34);
   --newtone-control-primary-rest-border: var(--newtone-color-contrast-system-accent-12);
@@ -5792,9 +5882,14 @@
   --newtone-file-field-button-disabled-text: var(--newtone-role-text-disabled);
   --newtone-file-field-button-disabled-border: var(--newtone-role-divider-secondary);
   --newtone-file-field-input-text: var(--newtone-role-text-secondary);
-  --newtone-file-field-focus-ring: var(--newtone-role-text-accent);
+  --newtone-file-field-focus-ring: var(--newtone-focus-focus-ring);
+  --newtone-focus-focus-ring: var(--newtone-color-contrast-system-support-34);
   --newtone-framed-icon-fill: var(--newtone-role-surface-secondary);
   --newtone-framed-icon-text: var(--newtone-role-text-accent);
+  --newtone-here-text: var(--newtone-color-contrast-system-support-34);
+  --newtone-here-border: var(--newtone-color-contrast-system-support-34);
+  --newtone-highlight-fill: var(--newtone-color-contrast-system-accent-16);
+  --newtone-highlight-text: var(--newtone-color-system-neutral-50);
   --newtone-icon-link-rest-text: var(--newtone-role-text-secondary);
   --newtone-icon-link-hover-text: var(--newtone-role-text-accent);
   --newtone-icon-link-focus-ring: var(--newtone-color-contrast-system-accent-28);
@@ -5812,6 +5907,7 @@
   --newtone-link-standalone-pressed-text: var(--newtone-color-contrast-system-accent-50);
   --newtone-link-standalone-pressed-border: var(--newtone-color-contrast-system-accent-50);
   --newtone-link-standalone-focus-ring: var(--newtone-color-contrast-system-accent-28);
+  --newtone-link-plain-text: var(--newtone-color-contrast-system-support-34);
   --newtone-logo-primary-fill: var(--newtone-color-contrast-system-neutral-50);
   --newtone-logo-primary-text: transparent;
   --newtone-logo-primary-border: transparent;
@@ -5856,6 +5952,8 @@
   --newtone-navbar-link-here-focus-ring: var(--newtone-color-contrast-system-accent-28);
   --newtone-navbar-bar-fill: var(--newtone-color-contrast-system-accent-10);
   --newtone-navbar-bar-border: var(--newtone-role-divider-secondary);
+  --newtone-notification-fill: var(--newtone-color-contrast-system-support-34);
+  --newtone-notification-text: var(--newtone-role-surface-primary);
   --newtone-numbered-list-marker-text: var(--newtone-role-text-accent);
   --newtone-quick-action-rest-fill: var(--newtone-color-contrast-system-accent-10);
   --newtone-quick-action-rest-text: var(--newtone-color-contrast-system-accent-44);
@@ -5878,6 +5976,9 @@
   --newtone-selection-fill: var(--newtone-color-contrast-system-accent-16);
   --newtone-selection-text: var(--newtone-color-system-neutral-50);
   --newtone-selection-border: transparent;
+  --newtone-selection-mark-fill: var(--newtone-color-contrast-system-support-34);
+  --newtone-selection-mark-text: var(--newtone-color-contrast-system-support-34);
+  --newtone-selection-mark-border: var(--newtone-color-contrast-system-support-34);
   --newtone-signage-neutral-fill: var(--newtone-color-contrast-system-neutral-14);
   --newtone-signage-neutral-text: var(--newtone-color-contrast-system-neutral-38);
   --newtone-signage-neutral-border: transparent;
@@ -6054,7 +6155,7 @@
   --newtone-checkbox-group-option-text: var(--newtone-role-text-primary);
   --newtone-checkbox-group-option-disabled-text: var(--newtone-role-text-disabled);
   --newtone-checkbox-group-box-fill: var(--newtone-role-text-accent);
-  --newtone-checkbox-group-focus-ring: var(--newtone-role-text-accent);
+  --newtone-checkbox-group-focus-ring: var(--newtone-focus-focus-ring);
   --newtone-control-primary-rest-fill: transparent;
   --newtone-control-primary-rest-text: var(--newtone-color-contrast-system-neutral-5);
   --newtone-control-primary-rest-border: var(--newtone-color-contrast-system-accent-24);
@@ -6150,9 +6251,14 @@
   --newtone-file-field-button-disabled-text: var(--newtone-role-text-disabled);
   --newtone-file-field-button-disabled-border: var(--newtone-role-divider-secondary);
   --newtone-file-field-input-text: var(--newtone-role-text-secondary);
-  --newtone-file-field-focus-ring: var(--newtone-role-text-accent);
+  --newtone-file-field-focus-ring: var(--newtone-focus-focus-ring);
+  --newtone-focus-focus-ring: var(--newtone-color-contrast-system-support-6);
   --newtone-framed-icon-fill: var(--newtone-role-surface-secondary);
   --newtone-framed-icon-text: var(--newtone-role-text-accent);
+  --newtone-here-text: var(--newtone-color-contrast-system-support-6);
+  --newtone-here-border: var(--newtone-color-contrast-system-support-6);
+  --newtone-highlight-fill: var(--newtone-color-contrast-system-support-6);
+  --newtone-highlight-text: var(--newtone-color-system-neutral-50);
   --newtone-icon-link-rest-text: var(--newtone-role-text-secondary);
   --newtone-icon-link-hover-text: var(--newtone-role-text-accent);
   --newtone-icon-link-focus-ring: var(--newtone-color-contrast-system-neutral-0);
@@ -6170,6 +6276,7 @@
   --newtone-link-standalone-pressed-text: var(--newtone-color-contrast-system-neutral-0);
   --newtone-link-standalone-pressed-border: var(--newtone-color-contrast-system-neutral-0);
   --newtone-link-standalone-focus-ring: var(--newtone-color-contrast-system-neutral-0);
+  --newtone-link-plain-text: var(--newtone-color-contrast-system-support-6);
   --newtone-logo-primary-fill: var(--newtone-color-contrast-system-accent-0);
   --newtone-logo-primary-text: transparent;
   --newtone-logo-primary-border: transparent;
@@ -6214,6 +6321,8 @@
   --newtone-navbar-link-here-focus-ring: var(--newtone-color-contrast-system-neutral-0);
   --newtone-navbar-bar-fill: var(--newtone-color-contrast-system-accent-30);
   --newtone-navbar-bar-border: var(--newtone-role-divider-secondary);
+  --newtone-notification-fill: var(--newtone-color-contrast-system-support-6);
+  --newtone-notification-text: var(--newtone-role-surface-primary);
   --newtone-numbered-list-marker-text: var(--newtone-role-text-accent);
   --newtone-quick-action-rest-fill: var(--newtone-color-contrast-system-accent-30);
   --newtone-quick-action-rest-text: var(--newtone-color-contrast-system-neutral-2);
@@ -6236,6 +6345,9 @@
   --newtone-selection-fill: var(--newtone-color-contrast-system-accent-40);
   --newtone-selection-text: var(--newtone-color-system-neutral-0);
   --newtone-selection-border: transparent;
+  --newtone-selection-mark-fill: var(--newtone-color-contrast-system-support-6);
+  --newtone-selection-mark-text: var(--newtone-color-contrast-system-support-6);
+  --newtone-selection-mark-border: var(--newtone-color-contrast-system-support-6);
   --newtone-signage-neutral-fill: var(--newtone-color-contrast-system-neutral-8);
   --newtone-signage-neutral-text: var(--newtone-color-contrast-system-neutral-32);
   --newtone-signage-neutral-border: transparent;
@@ -6412,7 +6524,7 @@
   --newtone-checkbox-group-option-text: var(--newtone-role-text-primary);
   --newtone-checkbox-group-option-disabled-text: var(--newtone-role-text-disabled);
   --newtone-checkbox-group-box-fill: var(--newtone-role-text-accent);
-  --newtone-checkbox-group-focus-ring: var(--newtone-role-text-accent);
+  --newtone-checkbox-group-focus-ring: var(--newtone-focus-focus-ring);
   --newtone-control-primary-rest-fill: transparent;
   --newtone-control-primary-rest-text: var(--newtone-color-contrast-system-neutral-7);
   --newtone-control-primary-rest-border: var(--newtone-color-contrast-system-accent-26);
@@ -6508,9 +6620,14 @@
   --newtone-file-field-button-disabled-text: var(--newtone-role-text-disabled);
   --newtone-file-field-button-disabled-border: var(--newtone-role-divider-secondary);
   --newtone-file-field-input-text: var(--newtone-role-text-secondary);
-  --newtone-file-field-focus-ring: var(--newtone-role-text-accent);
+  --newtone-file-field-focus-ring: var(--newtone-focus-focus-ring);
+  --newtone-focus-focus-ring: var(--newtone-color-contrast-system-support-8);
   --newtone-framed-icon-fill: var(--newtone-role-surface-secondary);
   --newtone-framed-icon-text: var(--newtone-role-text-accent);
+  --newtone-here-text: var(--newtone-color-contrast-system-support-8);
+  --newtone-here-border: var(--newtone-color-contrast-system-support-8);
+  --newtone-highlight-fill: var(--newtone-color-contrast-system-support-8);
+  --newtone-highlight-text: var(--newtone-color-system-neutral-50);
   --newtone-icon-link-rest-text: var(--newtone-role-text-secondary);
   --newtone-icon-link-hover-text: var(--newtone-role-text-accent);
   --newtone-icon-link-focus-ring: var(--newtone-color-contrast-system-neutral-2);
@@ -6528,6 +6645,7 @@
   --newtone-link-standalone-pressed-text: var(--newtone-color-contrast-system-neutral-2);
   --newtone-link-standalone-pressed-border: var(--newtone-color-contrast-system-neutral-2);
   --newtone-link-standalone-focus-ring: var(--newtone-color-contrast-system-neutral-2);
+  --newtone-link-plain-text: var(--newtone-color-contrast-system-support-8);
   --newtone-logo-primary-fill: var(--newtone-color-contrast-system-accent-2);
   --newtone-logo-primary-text: transparent;
   --newtone-logo-primary-border: transparent;
@@ -6572,6 +6690,8 @@
   --newtone-navbar-link-here-focus-ring: var(--newtone-color-contrast-system-neutral-2);
   --newtone-navbar-bar-fill: var(--newtone-color-contrast-system-accent-32);
   --newtone-navbar-bar-border: var(--newtone-role-divider-secondary);
+  --newtone-notification-fill: var(--newtone-color-contrast-system-support-8);
+  --newtone-notification-text: var(--newtone-role-surface-primary);
   --newtone-numbered-list-marker-text: var(--newtone-role-text-accent);
   --newtone-quick-action-rest-fill: var(--newtone-color-contrast-system-accent-32);
   --newtone-quick-action-rest-text: var(--newtone-color-contrast-system-neutral-4);
@@ -6594,6 +6714,9 @@
   --newtone-selection-fill: var(--newtone-color-contrast-system-accent-42);
   --newtone-selection-text: var(--newtone-color-system-neutral-0);
   --newtone-selection-border: transparent;
+  --newtone-selection-mark-fill: var(--newtone-color-contrast-system-support-8);
+  --newtone-selection-mark-text: var(--newtone-color-contrast-system-support-8);
+  --newtone-selection-mark-border: var(--newtone-color-contrast-system-support-8);
   --newtone-signage-neutral-fill: var(--newtone-color-contrast-system-neutral-10);
   --newtone-signage-neutral-text: var(--newtone-color-contrast-system-neutral-34);
   --newtone-signage-neutral-border: transparent;
@@ -6770,7 +6893,7 @@
   --newtone-checkbox-group-option-text: var(--newtone-role-text-primary);
   --newtone-checkbox-group-option-disabled-text: var(--newtone-role-text-disabled);
   --newtone-checkbox-group-box-fill: var(--newtone-role-text-accent);
-  --newtone-checkbox-group-focus-ring: var(--newtone-role-text-accent);
+  --newtone-checkbox-group-focus-ring: var(--newtone-focus-focus-ring);
   --newtone-control-primary-rest-fill: transparent;
   --newtone-control-primary-rest-text: var(--newtone-color-contrast-system-neutral-9);
   --newtone-control-primary-rest-border: var(--newtone-color-contrast-system-accent-28);
@@ -6866,9 +6989,14 @@
   --newtone-file-field-button-disabled-text: var(--newtone-role-text-disabled);
   --newtone-file-field-button-disabled-border: var(--newtone-role-divider-secondary);
   --newtone-file-field-input-text: var(--newtone-role-text-secondary);
-  --newtone-file-field-focus-ring: var(--newtone-role-text-accent);
+  --newtone-file-field-focus-ring: var(--newtone-focus-focus-ring);
+  --newtone-focus-focus-ring: var(--newtone-color-contrast-system-support-10);
   --newtone-framed-icon-fill: var(--newtone-role-surface-secondary);
   --newtone-framed-icon-text: var(--newtone-role-text-accent);
+  --newtone-here-text: var(--newtone-color-contrast-system-support-10);
+  --newtone-here-border: var(--newtone-color-contrast-system-support-10);
+  --newtone-highlight-fill: var(--newtone-color-contrast-system-support-10);
+  --newtone-highlight-text: var(--newtone-color-system-neutral-50);
   --newtone-icon-link-rest-text: var(--newtone-role-text-secondary);
   --newtone-icon-link-hover-text: var(--newtone-role-text-accent);
   --newtone-icon-link-focus-ring: var(--newtone-color-contrast-system-neutral-4);
@@ -6886,6 +7014,7 @@
   --newtone-link-standalone-pressed-text: var(--newtone-color-contrast-system-neutral-4);
   --newtone-link-standalone-pressed-border: var(--newtone-color-contrast-system-neutral-4);
   --newtone-link-standalone-focus-ring: var(--newtone-color-contrast-system-neutral-4);
+  --newtone-link-plain-text: var(--newtone-color-contrast-system-support-10);
   --newtone-logo-primary-fill: var(--newtone-color-contrast-system-accent-4);
   --newtone-logo-primary-text: transparent;
   --newtone-logo-primary-border: transparent;
@@ -6930,6 +7059,8 @@
   --newtone-navbar-link-here-focus-ring: var(--newtone-color-contrast-system-neutral-4);
   --newtone-navbar-bar-fill: var(--newtone-color-contrast-system-accent-34);
   --newtone-navbar-bar-border: var(--newtone-role-divider-secondary);
+  --newtone-notification-fill: var(--newtone-color-contrast-system-support-10);
+  --newtone-notification-text: var(--newtone-role-surface-primary);
   --newtone-numbered-list-marker-text: var(--newtone-role-text-accent);
   --newtone-quick-action-rest-fill: var(--newtone-color-contrast-system-accent-34);
   --newtone-quick-action-rest-text: var(--newtone-color-contrast-system-neutral-6);
@@ -6952,6 +7083,9 @@
   --newtone-selection-fill: var(--newtone-color-contrast-system-accent-44);
   --newtone-selection-text: var(--newtone-color-system-neutral-0);
   --newtone-selection-border: transparent;
+  --newtone-selection-mark-fill: var(--newtone-color-contrast-system-support-10);
+  --newtone-selection-mark-text: var(--newtone-color-contrast-system-support-10);
+  --newtone-selection-mark-border: var(--newtone-color-contrast-system-support-10);
   --newtone-signage-neutral-fill: var(--newtone-color-contrast-system-neutral-12);
   --newtone-signage-neutral-text: var(--newtone-color-contrast-system-neutral-36);
   --newtone-signage-neutral-border: transparent;
@@ -7128,7 +7262,7 @@
   --newtone-checkbox-group-option-text: var(--newtone-role-text-primary);
   --newtone-checkbox-group-option-disabled-text: var(--newtone-role-text-disabled);
   --newtone-checkbox-group-box-fill: var(--newtone-role-text-accent);
-  --newtone-checkbox-group-focus-ring: var(--newtone-role-text-accent);
+  --newtone-checkbox-group-focus-ring: var(--newtone-focus-focus-ring);
   --newtone-control-primary-rest-fill: transparent;
   --newtone-control-primary-rest-text: var(--newtone-color-contrast-system-neutral-16);
   --newtone-control-primary-rest-border: var(--newtone-color-contrast-system-neutral-40);
@@ -7224,9 +7358,14 @@
   --newtone-file-field-button-disabled-text: var(--newtone-role-text-disabled);
   --newtone-file-field-button-disabled-border: var(--newtone-role-divider-secondary);
   --newtone-file-field-input-text: var(--newtone-role-text-secondary);
-  --newtone-file-field-focus-ring: var(--newtone-role-text-accent);
+  --newtone-file-field-focus-ring: var(--newtone-focus-focus-ring);
+  --newtone-focus-focus-ring: var(--newtone-color-contrast-system-accent-16);
   --newtone-framed-icon-fill: var(--newtone-role-surface-secondary);
   --newtone-framed-icon-text: var(--newtone-role-text-accent);
+  --newtone-here-text: var(--newtone-color-contrast-system-accent-16);
+  --newtone-here-border: var(--newtone-color-contrast-system-accent-16);
+  --newtone-highlight-fill: var(--newtone-color-contrast-system-accent-34);
+  --newtone-highlight-text: var(--newtone-color-system-neutral-0);
   --newtone-icon-link-rest-text: var(--newtone-role-text-secondary);
   --newtone-icon-link-hover-text: var(--newtone-role-text-accent);
   --newtone-icon-link-focus-ring: var(--newtone-color-contrast-system-accent-26);
@@ -7244,6 +7383,7 @@
   --newtone-link-standalone-pressed-text: var(--newtone-color-contrast-system-accent-10);
   --newtone-link-standalone-pressed-border: var(--newtone-color-contrast-system-accent-10);
   --newtone-link-standalone-focus-ring: var(--newtone-color-contrast-system-accent-26);
+  --newtone-link-plain-text: var(--newtone-color-contrast-system-accent-16);
   --newtone-logo-primary-fill: var(--newtone-color-contrast-system-neutral-0);
   --newtone-logo-primary-text: transparent;
   --newtone-logo-primary-border: transparent;
@@ -7288,6 +7428,8 @@
   --newtone-navbar-link-here-focus-ring: var(--newtone-color-contrast-system-accent-26);
   --newtone-navbar-bar-fill: var(--newtone-color-contrast-system-neutral-46);
   --newtone-navbar-bar-border: var(--newtone-role-divider-secondary);
+  --newtone-notification-fill: var(--newtone-color-contrast-system-accent-16);
+  --newtone-notification-text: var(--newtone-role-surface-primary);
   --newtone-numbered-list-marker-text: var(--newtone-role-text-accent);
   --newtone-quick-action-rest-fill: var(--newtone-color-contrast-system-neutral-46);
   --newtone-quick-action-rest-text: var(--newtone-color-contrast-system-neutral-6);
@@ -7310,6 +7452,9 @@
   --newtone-selection-fill: var(--newtone-color-contrast-system-accent-34);
   --newtone-selection-text: var(--newtone-color-system-neutral-0);
   --newtone-selection-border: transparent;
+  --newtone-selection-mark-fill: var(--newtone-color-contrast-system-accent-16);
+  --newtone-selection-mark-text: var(--newtone-color-contrast-system-accent-16);
+  --newtone-selection-mark-border: var(--newtone-color-contrast-system-accent-16);
   --newtone-signage-neutral-fill: var(--newtone-color-contrast-system-neutral-32);
   --newtone-signage-neutral-text: var(--newtone-color-contrast-system-neutral-8);
   --newtone-signage-neutral-border: transparent;
@@ -7486,7 +7631,7 @@
   --newtone-checkbox-group-option-text: var(--newtone-role-text-primary);
   --newtone-checkbox-group-option-disabled-text: var(--newtone-role-text-disabled);
   --newtone-checkbox-group-box-fill: var(--newtone-role-text-accent);
-  --newtone-checkbox-group-focus-ring: var(--newtone-role-text-accent);
+  --newtone-checkbox-group-focus-ring: var(--newtone-focus-focus-ring);
   --newtone-control-primary-rest-fill: transparent;
   --newtone-control-primary-rest-text: var(--newtone-color-contrast-system-neutral-18);
   --newtone-control-primary-rest-border: var(--newtone-color-contrast-system-neutral-42);
@@ -7582,9 +7727,14 @@
   --newtone-file-field-button-disabled-text: var(--newtone-role-text-disabled);
   --newtone-file-field-button-disabled-border: var(--newtone-role-divider-secondary);
   --newtone-file-field-input-text: var(--newtone-role-text-secondary);
-  --newtone-file-field-focus-ring: var(--newtone-role-text-accent);
+  --newtone-file-field-focus-ring: var(--newtone-focus-focus-ring);
+  --newtone-focus-focus-ring: var(--newtone-color-contrast-system-accent-18);
   --newtone-framed-icon-fill: var(--newtone-role-surface-secondary);
   --newtone-framed-icon-text: var(--newtone-role-text-accent);
+  --newtone-here-text: var(--newtone-color-contrast-system-accent-18);
+  --newtone-here-border: var(--newtone-color-contrast-system-accent-18);
+  --newtone-highlight-fill: var(--newtone-color-contrast-system-accent-36);
+  --newtone-highlight-text: var(--newtone-color-system-neutral-0);
   --newtone-icon-link-rest-text: var(--newtone-role-text-secondary);
   --newtone-icon-link-hover-text: var(--newtone-role-text-accent);
   --newtone-icon-link-focus-ring: var(--newtone-color-contrast-system-accent-28);
@@ -7602,6 +7752,7 @@
   --newtone-link-standalone-pressed-text: var(--newtone-color-contrast-system-accent-12);
   --newtone-link-standalone-pressed-border: var(--newtone-color-contrast-system-accent-12);
   --newtone-link-standalone-focus-ring: var(--newtone-color-contrast-system-accent-28);
+  --newtone-link-plain-text: var(--newtone-color-contrast-system-accent-18);
   --newtone-logo-primary-fill: var(--newtone-color-contrast-system-neutral-2);
   --newtone-logo-primary-text: transparent;
   --newtone-logo-primary-border: transparent;
@@ -7646,6 +7797,8 @@
   --newtone-navbar-link-here-focus-ring: var(--newtone-color-contrast-system-accent-28);
   --newtone-navbar-bar-fill: var(--newtone-color-contrast-system-neutral-48);
   --newtone-navbar-bar-border: var(--newtone-role-divider-secondary);
+  --newtone-notification-fill: var(--newtone-color-contrast-system-accent-18);
+  --newtone-notification-text: var(--newtone-role-surface-primary);
   --newtone-numbered-list-marker-text: var(--newtone-role-text-accent);
   --newtone-quick-action-rest-fill: var(--newtone-color-contrast-system-neutral-48);
   --newtone-quick-action-rest-text: var(--newtone-color-contrast-system-neutral-8);
@@ -7668,6 +7821,9 @@
   --newtone-selection-fill: var(--newtone-color-contrast-system-accent-36);
   --newtone-selection-text: var(--newtone-color-system-neutral-0);
   --newtone-selection-border: transparent;
+  --newtone-selection-mark-fill: var(--newtone-color-contrast-system-accent-18);
+  --newtone-selection-mark-text: var(--newtone-color-contrast-system-accent-18);
+  --newtone-selection-mark-border: var(--newtone-color-contrast-system-accent-18);
   --newtone-signage-neutral-fill: var(--newtone-color-contrast-system-neutral-34);
   --newtone-signage-neutral-text: var(--newtone-color-contrast-system-neutral-10);
   --newtone-signage-neutral-border: transparent;
@@ -7844,7 +8000,7 @@
   --newtone-checkbox-group-option-text: var(--newtone-role-text-primary);
   --newtone-checkbox-group-option-disabled-text: var(--newtone-role-text-disabled);
   --newtone-checkbox-group-box-fill: var(--newtone-role-text-accent);
-  --newtone-checkbox-group-focus-ring: var(--newtone-role-text-accent);
+  --newtone-checkbox-group-focus-ring: var(--newtone-focus-focus-ring);
   --newtone-control-primary-rest-fill: transparent;
   --newtone-control-primary-rest-text: var(--newtone-color-contrast-system-neutral-20);
   --newtone-control-primary-rest-border: var(--newtone-color-contrast-system-neutral-44);
@@ -7940,9 +8096,14 @@
   --newtone-file-field-button-disabled-text: var(--newtone-role-text-disabled);
   --newtone-file-field-button-disabled-border: var(--newtone-role-divider-secondary);
   --newtone-file-field-input-text: var(--newtone-role-text-secondary);
-  --newtone-file-field-focus-ring: var(--newtone-role-text-accent);
+  --newtone-file-field-focus-ring: var(--newtone-focus-focus-ring);
+  --newtone-focus-focus-ring: var(--newtone-color-contrast-system-accent-20);
   --newtone-framed-icon-fill: var(--newtone-role-surface-secondary);
   --newtone-framed-icon-text: var(--newtone-role-text-accent);
+  --newtone-here-text: var(--newtone-color-contrast-system-accent-20);
+  --newtone-here-border: var(--newtone-color-contrast-system-accent-20);
+  --newtone-highlight-fill: var(--newtone-color-contrast-system-accent-38);
+  --newtone-highlight-text: var(--newtone-color-system-neutral-0);
   --newtone-icon-link-rest-text: var(--newtone-role-text-secondary);
   --newtone-icon-link-hover-text: var(--newtone-role-text-accent);
   --newtone-icon-link-focus-ring: var(--newtone-color-contrast-system-accent-30);
@@ -7960,6 +8121,7 @@
   --newtone-link-standalone-pressed-text: var(--newtone-color-contrast-system-accent-14);
   --newtone-link-standalone-pressed-border: var(--newtone-color-contrast-system-accent-14);
   --newtone-link-standalone-focus-ring: var(--newtone-color-contrast-system-accent-30);
+  --newtone-link-plain-text: var(--newtone-color-contrast-system-accent-20);
   --newtone-logo-primary-fill: var(--newtone-color-contrast-system-neutral-4);
   --newtone-logo-primary-text: transparent;
   --newtone-logo-primary-border: transparent;
@@ -8004,6 +8166,8 @@
   --newtone-navbar-link-here-focus-ring: var(--newtone-color-contrast-system-accent-30);
   --newtone-navbar-bar-fill: var(--newtone-color-contrast-system-neutral-50);
   --newtone-navbar-bar-border: var(--newtone-role-divider-secondary);
+  --newtone-notification-fill: var(--newtone-color-contrast-system-accent-20);
+  --newtone-notification-text: var(--newtone-role-surface-primary);
   --newtone-numbered-list-marker-text: var(--newtone-role-text-accent);
   --newtone-quick-action-rest-fill: var(--newtone-color-contrast-system-neutral-50);
   --newtone-quick-action-rest-text: var(--newtone-color-contrast-system-neutral-10);
@@ -8026,6 +8190,9 @@
   --newtone-selection-fill: var(--newtone-color-contrast-system-accent-38);
   --newtone-selection-text: var(--newtone-color-system-neutral-0);
   --newtone-selection-border: transparent;
+  --newtone-selection-mark-fill: var(--newtone-color-contrast-system-accent-20);
+  --newtone-selection-mark-text: var(--newtone-color-contrast-system-accent-20);
+  --newtone-selection-mark-border: var(--newtone-color-contrast-system-accent-20);
   --newtone-signage-neutral-fill: var(--newtone-color-contrast-system-neutral-36);
   --newtone-signage-neutral-text: var(--newtone-color-contrast-system-neutral-12);
   --newtone-signage-neutral-border: transparent;
@@ -8202,7 +8369,7 @@
   --newtone-checkbox-group-option-text: var(--newtone-role-text-primary);
   --newtone-checkbox-group-option-disabled-text: var(--newtone-role-text-disabled);
   --newtone-checkbox-group-box-fill: var(--newtone-role-text-accent);
-  --newtone-checkbox-group-focus-ring: var(--newtone-role-text-accent);
+  --newtone-checkbox-group-focus-ring: var(--newtone-focus-focus-ring);
   --newtone-control-primary-rest-fill: transparent;
   --newtone-control-primary-rest-text: var(--newtone-color-contrast-system-neutral-30);
   --newtone-control-primary-rest-border: var(--newtone-color-contrast-system-neutral-6);
@@ -8298,9 +8465,14 @@
   --newtone-file-field-button-disabled-text: var(--newtone-role-text-disabled);
   --newtone-file-field-button-disabled-border: var(--newtone-role-divider-secondary);
   --newtone-file-field-input-text: var(--newtone-role-text-secondary);
-  --newtone-file-field-focus-ring: var(--newtone-role-text-accent);
+  --newtone-file-field-focus-ring: var(--newtone-focus-focus-ring);
+  --newtone-focus-focus-ring: var(--newtone-color-contrast-system-accent-24);
   --newtone-framed-icon-fill: var(--newtone-role-surface-secondary);
   --newtone-framed-icon-text: var(--newtone-role-text-accent);
+  --newtone-here-text: var(--newtone-color-contrast-system-accent-24);
+  --newtone-here-border: var(--newtone-color-contrast-system-accent-24);
+  --newtone-highlight-fill: var(--newtone-color-contrast-system-accent-6);
+  --newtone-highlight-text: var(--newtone-color-system-neutral-50);
   --newtone-icon-link-rest-text: var(--newtone-role-text-secondary);
   --newtone-icon-link-hover-text: var(--newtone-role-text-accent);
   --newtone-icon-link-focus-ring: var(--newtone-color-contrast-system-accent-20);
@@ -8318,6 +8490,7 @@
   --newtone-link-standalone-pressed-text: var(--newtone-color-contrast-system-accent-46);
   --newtone-link-standalone-pressed-border: var(--newtone-color-contrast-system-accent-46);
   --newtone-link-standalone-focus-ring: var(--newtone-color-contrast-system-accent-20);
+  --newtone-link-plain-text: var(--newtone-color-contrast-system-accent-24);
   --newtone-logo-primary-fill: var(--newtone-color-contrast-system-neutral-40);
   --newtone-logo-primary-text: transparent;
   --newtone-logo-primary-border: transparent;
@@ -8362,6 +8535,8 @@
   --newtone-navbar-link-here-focus-ring: var(--newtone-color-contrast-system-accent-20);
   --newtone-navbar-bar-fill: var(--newtone-color-contrast-system-neutral-0);
   --newtone-navbar-bar-border: var(--newtone-role-divider-secondary);
+  --newtone-notification-fill: var(--newtone-color-contrast-system-accent-24);
+  --newtone-notification-text: var(--newtone-role-surface-primary);
   --newtone-numbered-list-marker-text: var(--newtone-role-text-accent);
   --newtone-quick-action-rest-fill: var(--newtone-color-contrast-system-neutral-0);
   --newtone-quick-action-rest-text: var(--newtone-color-contrast-system-neutral-40);
@@ -8384,6 +8559,9 @@
   --newtone-selection-fill: var(--newtone-color-contrast-system-accent-6);
   --newtone-selection-text: var(--newtone-color-system-neutral-50);
   --newtone-selection-border: transparent;
+  --newtone-selection-mark-fill: var(--newtone-color-contrast-system-accent-24);
+  --newtone-selection-mark-text: var(--newtone-color-contrast-system-accent-24);
+  --newtone-selection-mark-border: var(--newtone-color-contrast-system-accent-24);
   --newtone-signage-neutral-fill: var(--newtone-color-contrast-system-neutral-6);
   --newtone-signage-neutral-text: var(--newtone-color-contrast-system-neutral-30);
   --newtone-signage-neutral-border: transparent;
@@ -8560,7 +8738,7 @@
   --newtone-checkbox-group-option-text: var(--newtone-role-text-primary);
   --newtone-checkbox-group-option-disabled-text: var(--newtone-role-text-disabled);
   --newtone-checkbox-group-box-fill: var(--newtone-role-text-accent);
-  --newtone-checkbox-group-focus-ring: var(--newtone-role-text-accent);
+  --newtone-checkbox-group-focus-ring: var(--newtone-focus-focus-ring);
   --newtone-control-primary-rest-fill: transparent;
   --newtone-control-primary-rest-text: var(--newtone-color-contrast-system-neutral-32);
   --newtone-control-primary-rest-border: var(--newtone-color-contrast-system-neutral-8);
@@ -8656,9 +8834,14 @@
   --newtone-file-field-button-disabled-text: var(--newtone-role-text-disabled);
   --newtone-file-field-button-disabled-border: var(--newtone-role-divider-secondary);
   --newtone-file-field-input-text: var(--newtone-role-text-secondary);
-  --newtone-file-field-focus-ring: var(--newtone-role-text-accent);
+  --newtone-file-field-focus-ring: var(--newtone-focus-focus-ring);
+  --newtone-focus-focus-ring: var(--newtone-color-contrast-system-accent-26);
   --newtone-framed-icon-fill: var(--newtone-role-surface-secondary);
   --newtone-framed-icon-text: var(--newtone-role-text-accent);
+  --newtone-here-text: var(--newtone-color-contrast-system-accent-26);
+  --newtone-here-border: var(--newtone-color-contrast-system-accent-26);
+  --newtone-highlight-fill: var(--newtone-color-contrast-system-accent-8);
+  --newtone-highlight-text: var(--newtone-color-system-neutral-50);
   --newtone-icon-link-rest-text: var(--newtone-role-text-secondary);
   --newtone-icon-link-hover-text: var(--newtone-role-text-accent);
   --newtone-icon-link-focus-ring: var(--newtone-color-contrast-system-accent-22);
@@ -8676,6 +8859,7 @@
   --newtone-link-standalone-pressed-text: var(--newtone-color-contrast-system-accent-48);
   --newtone-link-standalone-pressed-border: var(--newtone-color-contrast-system-accent-48);
   --newtone-link-standalone-focus-ring: var(--newtone-color-contrast-system-accent-22);
+  --newtone-link-plain-text: var(--newtone-color-contrast-system-accent-26);
   --newtone-logo-primary-fill: var(--newtone-color-contrast-system-neutral-42);
   --newtone-logo-primary-text: transparent;
   --newtone-logo-primary-border: transparent;
@@ -8720,6 +8904,8 @@
   --newtone-navbar-link-here-focus-ring: var(--newtone-color-contrast-system-accent-22);
   --newtone-navbar-bar-fill: var(--newtone-color-contrast-system-neutral-2);
   --newtone-navbar-bar-border: var(--newtone-role-divider-secondary);
+  --newtone-notification-fill: var(--newtone-color-contrast-system-accent-26);
+  --newtone-notification-text: var(--newtone-role-surface-primary);
   --newtone-numbered-list-marker-text: var(--newtone-role-text-accent);
   --newtone-quick-action-rest-fill: var(--newtone-color-contrast-system-neutral-2);
   --newtone-quick-action-rest-text: var(--newtone-color-contrast-system-neutral-42);
@@ -8742,6 +8928,9 @@
   --newtone-selection-fill: var(--newtone-color-contrast-system-accent-8);
   --newtone-selection-text: var(--newtone-color-system-neutral-50);
   --newtone-selection-border: transparent;
+  --newtone-selection-mark-fill: var(--newtone-color-contrast-system-accent-26);
+  --newtone-selection-mark-text: var(--newtone-color-contrast-system-accent-26);
+  --newtone-selection-mark-border: var(--newtone-color-contrast-system-accent-26);
   --newtone-signage-neutral-fill: var(--newtone-color-contrast-system-neutral-8);
   --newtone-signage-neutral-text: var(--newtone-color-contrast-system-neutral-32);
   --newtone-signage-neutral-border: transparent;
@@ -8918,7 +9107,7 @@
   --newtone-checkbox-group-option-text: var(--newtone-role-text-primary);
   --newtone-checkbox-group-option-disabled-text: var(--newtone-role-text-disabled);
   --newtone-checkbox-group-box-fill: var(--newtone-role-text-accent);
-  --newtone-checkbox-group-focus-ring: var(--newtone-role-text-accent);
+  --newtone-checkbox-group-focus-ring: var(--newtone-focus-focus-ring);
   --newtone-control-primary-rest-fill: transparent;
   --newtone-control-primary-rest-text: var(--newtone-color-contrast-system-neutral-34);
   --newtone-control-primary-rest-border: var(--newtone-color-contrast-system-neutral-10);
@@ -9014,9 +9203,14 @@
   --newtone-file-field-button-disabled-text: var(--newtone-role-text-disabled);
   --newtone-file-field-button-disabled-border: var(--newtone-role-divider-secondary);
   --newtone-file-field-input-text: var(--newtone-role-text-secondary);
-  --newtone-file-field-focus-ring: var(--newtone-role-text-accent);
+  --newtone-file-field-focus-ring: var(--newtone-focus-focus-ring);
+  --newtone-focus-focus-ring: var(--newtone-color-contrast-system-accent-28);
   --newtone-framed-icon-fill: var(--newtone-role-surface-secondary);
   --newtone-framed-icon-text: var(--newtone-role-text-accent);
+  --newtone-here-text: var(--newtone-color-contrast-system-accent-28);
+  --newtone-here-border: var(--newtone-color-contrast-system-accent-28);
+  --newtone-highlight-fill: var(--newtone-color-contrast-system-accent-10);
+  --newtone-highlight-text: var(--newtone-color-system-neutral-50);
   --newtone-icon-link-rest-text: var(--newtone-role-text-secondary);
   --newtone-icon-link-hover-text: var(--newtone-role-text-accent);
   --newtone-icon-link-focus-ring: var(--newtone-color-contrast-system-accent-24);
@@ -9034,6 +9228,7 @@
   --newtone-link-standalone-pressed-text: var(--newtone-color-contrast-system-accent-50);
   --newtone-link-standalone-pressed-border: var(--newtone-color-contrast-system-accent-50);
   --newtone-link-standalone-focus-ring: var(--newtone-color-contrast-system-accent-24);
+  --newtone-link-plain-text: var(--newtone-color-contrast-system-accent-28);
   --newtone-logo-primary-fill: var(--newtone-color-contrast-system-neutral-44);
   --newtone-logo-primary-text: transparent;
   --newtone-logo-primary-border: transparent;
@@ -9078,6 +9273,8 @@
   --newtone-navbar-link-here-focus-ring: var(--newtone-color-contrast-system-accent-24);
   --newtone-navbar-bar-fill: var(--newtone-color-contrast-system-neutral-4);
   --newtone-navbar-bar-border: var(--newtone-role-divider-secondary);
+  --newtone-notification-fill: var(--newtone-color-contrast-system-accent-28);
+  --newtone-notification-text: var(--newtone-role-surface-primary);
   --newtone-numbered-list-marker-text: var(--newtone-role-text-accent);
   --newtone-quick-action-rest-fill: var(--newtone-color-contrast-system-neutral-4);
   --newtone-quick-action-rest-text: var(--newtone-color-contrast-system-neutral-44);
@@ -9100,6 +9297,9 @@
   --newtone-selection-fill: var(--newtone-color-contrast-system-accent-10);
   --newtone-selection-text: var(--newtone-color-system-neutral-50);
   --newtone-selection-border: transparent;
+  --newtone-selection-mark-fill: var(--newtone-color-contrast-system-accent-28);
+  --newtone-selection-mark-text: var(--newtone-color-contrast-system-accent-28);
+  --newtone-selection-mark-border: var(--newtone-color-contrast-system-accent-28);
   --newtone-signage-neutral-fill: var(--newtone-color-contrast-system-neutral-10);
   --newtone-signage-neutral-text: var(--newtone-color-contrast-system-neutral-34);
   --newtone-signage-neutral-border: transparent;
@@ -9276,7 +9476,7 @@
   --newtone-checkbox-group-option-text: var(--newtone-role-text-primary);
   --newtone-checkbox-group-option-disabled-text: var(--newtone-role-text-disabled);
   --newtone-checkbox-group-box-fill: var(--newtone-role-text-accent);
-  --newtone-checkbox-group-focus-ring: var(--newtone-role-text-accent);
+  --newtone-checkbox-group-focus-ring: var(--newtone-focus-focus-ring);
   --newtone-control-primary-rest-fill: transparent;
   --newtone-control-primary-rest-text: var(--newtone-color-contrast-system-accent-30);
   --newtone-control-primary-rest-border: var(--newtone-color-contrast-system-accent-8);
@@ -9372,9 +9572,14 @@
   --newtone-file-field-button-disabled-text: var(--newtone-role-text-disabled);
   --newtone-file-field-button-disabled-border: var(--newtone-role-divider-secondary);
   --newtone-file-field-input-text: var(--newtone-role-text-secondary);
-  --newtone-file-field-focus-ring: var(--newtone-role-text-accent);
+  --newtone-file-field-focus-ring: var(--newtone-focus-focus-ring);
+  --newtone-focus-focus-ring: var(--newtone-color-contrast-system-support-30);
   --newtone-framed-icon-fill: var(--newtone-role-surface-secondary);
   --newtone-framed-icon-text: var(--newtone-role-text-accent);
+  --newtone-here-text: var(--newtone-color-contrast-system-support-30);
+  --newtone-here-border: var(--newtone-color-contrast-system-support-30);
+  --newtone-highlight-fill: var(--newtone-color-contrast-system-accent-12);
+  --newtone-highlight-text: var(--newtone-color-system-neutral-50);
   --newtone-icon-link-rest-text: var(--newtone-role-text-secondary);
   --newtone-icon-link-hover-text: var(--newtone-role-text-accent);
   --newtone-icon-link-focus-ring: var(--newtone-color-contrast-system-accent-24);
@@ -9392,6 +9597,7 @@
   --newtone-link-standalone-pressed-text: var(--newtone-color-contrast-system-accent-46);
   --newtone-link-standalone-pressed-border: var(--newtone-color-contrast-system-accent-46);
   --newtone-link-standalone-focus-ring: var(--newtone-color-contrast-system-accent-24);
+  --newtone-link-plain-text: var(--newtone-color-contrast-system-support-30);
   --newtone-logo-primary-fill: var(--newtone-color-contrast-system-neutral-46);
   --newtone-logo-primary-text: transparent;
   --newtone-logo-primary-border: transparent;
@@ -9436,6 +9642,8 @@
   --newtone-navbar-link-here-focus-ring: var(--newtone-color-contrast-system-accent-24);
   --newtone-navbar-bar-fill: var(--newtone-color-contrast-system-accent-6);
   --newtone-navbar-bar-border: var(--newtone-role-divider-secondary);
+  --newtone-notification-fill: var(--newtone-color-contrast-system-support-30);
+  --newtone-notification-text: var(--newtone-role-surface-primary);
   --newtone-numbered-list-marker-text: var(--newtone-role-text-accent);
   --newtone-quick-action-rest-fill: var(--newtone-color-contrast-system-accent-6);
   --newtone-quick-action-rest-text: var(--newtone-color-contrast-system-accent-40);
@@ -9458,6 +9666,9 @@
   --newtone-selection-fill: var(--newtone-color-contrast-system-accent-12);
   --newtone-selection-text: var(--newtone-color-system-neutral-50);
   --newtone-selection-border: transparent;
+  --newtone-selection-mark-fill: var(--newtone-color-contrast-system-support-30);
+  --newtone-selection-mark-text: var(--newtone-color-contrast-system-support-30);
+  --newtone-selection-mark-border: var(--newtone-color-contrast-system-support-30);
   --newtone-signage-neutral-fill: var(--newtone-color-contrast-system-neutral-10);
   --newtone-signage-neutral-text: var(--newtone-color-contrast-system-neutral-34);
   --newtone-signage-neutral-border: transparent;
@@ -9634,7 +9845,7 @@
   --newtone-checkbox-group-option-text: var(--newtone-role-text-primary);
   --newtone-checkbox-group-option-disabled-text: var(--newtone-role-text-disabled);
   --newtone-checkbox-group-box-fill: var(--newtone-role-text-accent);
-  --newtone-checkbox-group-focus-ring: var(--newtone-role-text-accent);
+  --newtone-checkbox-group-focus-ring: var(--newtone-focus-focus-ring);
   --newtone-control-primary-rest-fill: transparent;
   --newtone-control-primary-rest-text: var(--newtone-color-contrast-system-accent-32);
   --newtone-control-primary-rest-border: var(--newtone-color-contrast-system-accent-10);
@@ -9730,9 +9941,14 @@
   --newtone-file-field-button-disabled-text: var(--newtone-role-text-disabled);
   --newtone-file-field-button-disabled-border: var(--newtone-role-divider-secondary);
   --newtone-file-field-input-text: var(--newtone-role-text-secondary);
-  --newtone-file-field-focus-ring: var(--newtone-role-text-accent);
+  --newtone-file-field-focus-ring: var(--newtone-focus-focus-ring);
+  --newtone-focus-focus-ring: var(--newtone-color-contrast-system-support-32);
   --newtone-framed-icon-fill: var(--newtone-role-surface-secondary);
   --newtone-framed-icon-text: var(--newtone-role-text-accent);
+  --newtone-here-text: var(--newtone-color-contrast-system-support-32);
+  --newtone-here-border: var(--newtone-color-contrast-system-support-32);
+  --newtone-highlight-fill: var(--newtone-color-contrast-system-accent-14);
+  --newtone-highlight-text: var(--newtone-color-system-neutral-50);
   --newtone-icon-link-rest-text: var(--newtone-role-text-secondary);
   --newtone-icon-link-hover-text: var(--newtone-role-text-accent);
   --newtone-icon-link-focus-ring: var(--newtone-color-contrast-system-accent-26);
@@ -9750,6 +9966,7 @@
   --newtone-link-standalone-pressed-text: var(--newtone-color-contrast-system-accent-48);
   --newtone-link-standalone-pressed-border: var(--newtone-color-contrast-system-accent-48);
   --newtone-link-standalone-focus-ring: var(--newtone-color-contrast-system-accent-26);
+  --newtone-link-plain-text: var(--newtone-color-contrast-system-support-32);
   --newtone-logo-primary-fill: var(--newtone-color-contrast-system-neutral-48);
   --newtone-logo-primary-text: transparent;
   --newtone-logo-primary-border: transparent;
@@ -9794,6 +10011,8 @@
   --newtone-navbar-link-here-focus-ring: var(--newtone-color-contrast-system-accent-26);
   --newtone-navbar-bar-fill: var(--newtone-color-contrast-system-accent-8);
   --newtone-navbar-bar-border: var(--newtone-role-divider-secondary);
+  --newtone-notification-fill: var(--newtone-color-contrast-system-support-32);
+  --newtone-notification-text: var(--newtone-role-surface-primary);
   --newtone-numbered-list-marker-text: var(--newtone-role-text-accent);
   --newtone-quick-action-rest-fill: var(--newtone-color-contrast-system-accent-8);
   --newtone-quick-action-rest-text: var(--newtone-color-contrast-system-accent-42);
@@ -9816,6 +10035,9 @@
   --newtone-selection-fill: var(--newtone-color-contrast-system-accent-14);
   --newtone-selection-text: var(--newtone-color-system-neutral-50);
   --newtone-selection-border: transparent;
+  --newtone-selection-mark-fill: var(--newtone-color-contrast-system-support-32);
+  --newtone-selection-mark-text: var(--newtone-color-contrast-system-support-32);
+  --newtone-selection-mark-border: var(--newtone-color-contrast-system-support-32);
   --newtone-signage-neutral-fill: var(--newtone-color-contrast-system-neutral-12);
   --newtone-signage-neutral-text: var(--newtone-color-contrast-system-neutral-36);
   --newtone-signage-neutral-border: transparent;
@@ -9992,7 +10214,7 @@
   --newtone-checkbox-group-option-text: var(--newtone-role-text-primary);
   --newtone-checkbox-group-option-disabled-text: var(--newtone-role-text-disabled);
   --newtone-checkbox-group-box-fill: var(--newtone-role-text-accent);
-  --newtone-checkbox-group-focus-ring: var(--newtone-role-text-accent);
+  --newtone-checkbox-group-focus-ring: var(--newtone-focus-focus-ring);
   --newtone-control-primary-rest-fill: transparent;
   --newtone-control-primary-rest-text: var(--newtone-color-contrast-system-accent-34);
   --newtone-control-primary-rest-border: var(--newtone-color-contrast-system-accent-12);
@@ -10088,9 +10310,14 @@
   --newtone-file-field-button-disabled-text: var(--newtone-role-text-disabled);
   --newtone-file-field-button-disabled-border: var(--newtone-role-divider-secondary);
   --newtone-file-field-input-text: var(--newtone-role-text-secondary);
-  --newtone-file-field-focus-ring: var(--newtone-role-text-accent);
+  --newtone-file-field-focus-ring: var(--newtone-focus-focus-ring);
+  --newtone-focus-focus-ring: var(--newtone-color-contrast-system-support-34);
   --newtone-framed-icon-fill: var(--newtone-role-surface-secondary);
   --newtone-framed-icon-text: var(--newtone-role-text-accent);
+  --newtone-here-text: var(--newtone-color-contrast-system-support-34);
+  --newtone-here-border: var(--newtone-color-contrast-system-support-34);
+  --newtone-highlight-fill: var(--newtone-color-contrast-system-accent-16);
+  --newtone-highlight-text: var(--newtone-color-system-neutral-50);
   --newtone-icon-link-rest-text: var(--newtone-role-text-secondary);
   --newtone-icon-link-hover-text: var(--newtone-role-text-accent);
   --newtone-icon-link-focus-ring: var(--newtone-color-contrast-system-accent-28);
@@ -10108,6 +10335,7 @@
   --newtone-link-standalone-pressed-text: var(--newtone-color-contrast-system-accent-50);
   --newtone-link-standalone-pressed-border: var(--newtone-color-contrast-system-accent-50);
   --newtone-link-standalone-focus-ring: var(--newtone-color-contrast-system-accent-28);
+  --newtone-link-plain-text: var(--newtone-color-contrast-system-support-34);
   --newtone-logo-primary-fill: var(--newtone-color-contrast-system-neutral-50);
   --newtone-logo-primary-text: transparent;
   --newtone-logo-primary-border: transparent;
@@ -10152,6 +10380,8 @@
   --newtone-navbar-link-here-focus-ring: var(--newtone-color-contrast-system-accent-28);
   --newtone-navbar-bar-fill: var(--newtone-color-contrast-system-accent-10);
   --newtone-navbar-bar-border: var(--newtone-role-divider-secondary);
+  --newtone-notification-fill: var(--newtone-color-contrast-system-support-34);
+  --newtone-notification-text: var(--newtone-role-surface-primary);
   --newtone-numbered-list-marker-text: var(--newtone-role-text-accent);
   --newtone-quick-action-rest-fill: var(--newtone-color-contrast-system-accent-10);
   --newtone-quick-action-rest-text: var(--newtone-color-contrast-system-accent-44);
@@ -10174,6 +10404,9 @@
   --newtone-selection-fill: var(--newtone-color-contrast-system-accent-16);
   --newtone-selection-text: var(--newtone-color-system-neutral-50);
   --newtone-selection-border: transparent;
+  --newtone-selection-mark-fill: var(--newtone-color-contrast-system-support-34);
+  --newtone-selection-mark-text: var(--newtone-color-contrast-system-support-34);
+  --newtone-selection-mark-border: var(--newtone-color-contrast-system-support-34);
   --newtone-signage-neutral-fill: var(--newtone-color-contrast-system-neutral-14);
   --newtone-signage-neutral-text: var(--newtone-color-contrast-system-neutral-38);
   --newtone-signage-neutral-border: transparent;
@@ -10350,7 +10583,7 @@
   --newtone-checkbox-group-option-text: var(--newtone-role-text-primary);
   --newtone-checkbox-group-option-disabled-text: var(--newtone-role-text-disabled);
   --newtone-checkbox-group-box-fill: var(--newtone-role-text-accent);
-  --newtone-checkbox-group-focus-ring: var(--newtone-role-text-accent);
+  --newtone-checkbox-group-focus-ring: var(--newtone-focus-focus-ring);
   --newtone-control-primary-rest-fill: transparent;
   --newtone-control-primary-rest-text: var(--newtone-color-contrast-system-neutral-5);
   --newtone-control-primary-rest-border: var(--newtone-color-contrast-system-accent-24);
@@ -10446,9 +10679,14 @@
   --newtone-file-field-button-disabled-text: var(--newtone-role-text-disabled);
   --newtone-file-field-button-disabled-border: var(--newtone-role-divider-secondary);
   --newtone-file-field-input-text: var(--newtone-role-text-secondary);
-  --newtone-file-field-focus-ring: var(--newtone-role-text-accent);
+  --newtone-file-field-focus-ring: var(--newtone-focus-focus-ring);
+  --newtone-focus-focus-ring: var(--newtone-color-contrast-system-support-6);
   --newtone-framed-icon-fill: var(--newtone-role-surface-secondary);
   --newtone-framed-icon-text: var(--newtone-role-text-accent);
+  --newtone-here-text: var(--newtone-color-contrast-system-support-6);
+  --newtone-here-border: var(--newtone-color-contrast-system-support-6);
+  --newtone-highlight-fill: var(--newtone-color-contrast-system-support-6);
+  --newtone-highlight-text: var(--newtone-color-system-neutral-50);
   --newtone-icon-link-rest-text: var(--newtone-role-text-secondary);
   --newtone-icon-link-hover-text: var(--newtone-role-text-accent);
   --newtone-icon-link-focus-ring: var(--newtone-color-contrast-system-neutral-0);
@@ -10466,6 +10704,7 @@
   --newtone-link-standalone-pressed-text: var(--newtone-color-contrast-system-neutral-0);
   --newtone-link-standalone-pressed-border: var(--newtone-color-contrast-system-neutral-0);
   --newtone-link-standalone-focus-ring: var(--newtone-color-contrast-system-neutral-0);
+  --newtone-link-plain-text: var(--newtone-color-contrast-system-support-6);
   --newtone-logo-primary-fill: var(--newtone-color-contrast-system-accent-0);
   --newtone-logo-primary-text: transparent;
   --newtone-logo-primary-border: transparent;
@@ -10510,6 +10749,8 @@
   --newtone-navbar-link-here-focus-ring: var(--newtone-color-contrast-system-neutral-0);
   --newtone-navbar-bar-fill: var(--newtone-color-contrast-system-accent-30);
   --newtone-navbar-bar-border: var(--newtone-role-divider-secondary);
+  --newtone-notification-fill: var(--newtone-color-contrast-system-support-6);
+  --newtone-notification-text: var(--newtone-role-surface-primary);
   --newtone-numbered-list-marker-text: var(--newtone-role-text-accent);
   --newtone-quick-action-rest-fill: var(--newtone-color-contrast-system-accent-30);
   --newtone-quick-action-rest-text: var(--newtone-color-contrast-system-neutral-2);
@@ -10532,6 +10773,9 @@
   --newtone-selection-fill: var(--newtone-color-contrast-system-accent-40);
   --newtone-selection-text: var(--newtone-color-system-neutral-0);
   --newtone-selection-border: transparent;
+  --newtone-selection-mark-fill: var(--newtone-color-contrast-system-support-6);
+  --newtone-selection-mark-text: var(--newtone-color-contrast-system-support-6);
+  --newtone-selection-mark-border: var(--newtone-color-contrast-system-support-6);
   --newtone-signage-neutral-fill: var(--newtone-color-contrast-system-neutral-8);
   --newtone-signage-neutral-text: var(--newtone-color-contrast-system-neutral-32);
   --newtone-signage-neutral-border: transparent;
@@ -10708,7 +10952,7 @@
   --newtone-checkbox-group-option-text: var(--newtone-role-text-primary);
   --newtone-checkbox-group-option-disabled-text: var(--newtone-role-text-disabled);
   --newtone-checkbox-group-box-fill: var(--newtone-role-text-accent);
-  --newtone-checkbox-group-focus-ring: var(--newtone-role-text-accent);
+  --newtone-checkbox-group-focus-ring: var(--newtone-focus-focus-ring);
   --newtone-control-primary-rest-fill: transparent;
   --newtone-control-primary-rest-text: var(--newtone-color-contrast-system-neutral-7);
   --newtone-control-primary-rest-border: var(--newtone-color-contrast-system-accent-26);
@@ -10804,9 +11048,14 @@
   --newtone-file-field-button-disabled-text: var(--newtone-role-text-disabled);
   --newtone-file-field-button-disabled-border: var(--newtone-role-divider-secondary);
   --newtone-file-field-input-text: var(--newtone-role-text-secondary);
-  --newtone-file-field-focus-ring: var(--newtone-role-text-accent);
+  --newtone-file-field-focus-ring: var(--newtone-focus-focus-ring);
+  --newtone-focus-focus-ring: var(--newtone-color-contrast-system-support-8);
   --newtone-framed-icon-fill: var(--newtone-role-surface-secondary);
   --newtone-framed-icon-text: var(--newtone-role-text-accent);
+  --newtone-here-text: var(--newtone-color-contrast-system-support-8);
+  --newtone-here-border: var(--newtone-color-contrast-system-support-8);
+  --newtone-highlight-fill: var(--newtone-color-contrast-system-support-8);
+  --newtone-highlight-text: var(--newtone-color-system-neutral-50);
   --newtone-icon-link-rest-text: var(--newtone-role-text-secondary);
   --newtone-icon-link-hover-text: var(--newtone-role-text-accent);
   --newtone-icon-link-focus-ring: var(--newtone-color-contrast-system-neutral-2);
@@ -10824,6 +11073,7 @@
   --newtone-link-standalone-pressed-text: var(--newtone-color-contrast-system-neutral-2);
   --newtone-link-standalone-pressed-border: var(--newtone-color-contrast-system-neutral-2);
   --newtone-link-standalone-focus-ring: var(--newtone-color-contrast-system-neutral-2);
+  --newtone-link-plain-text: var(--newtone-color-contrast-system-support-8);
   --newtone-logo-primary-fill: var(--newtone-color-contrast-system-accent-2);
   --newtone-logo-primary-text: transparent;
   --newtone-logo-primary-border: transparent;
@@ -10868,6 +11118,8 @@
   --newtone-navbar-link-here-focus-ring: var(--newtone-color-contrast-system-neutral-2);
   --newtone-navbar-bar-fill: var(--newtone-color-contrast-system-accent-32);
   --newtone-navbar-bar-border: var(--newtone-role-divider-secondary);
+  --newtone-notification-fill: var(--newtone-color-contrast-system-support-8);
+  --newtone-notification-text: var(--newtone-role-surface-primary);
   --newtone-numbered-list-marker-text: var(--newtone-role-text-accent);
   --newtone-quick-action-rest-fill: var(--newtone-color-contrast-system-accent-32);
   --newtone-quick-action-rest-text: var(--newtone-color-contrast-system-neutral-4);
@@ -10890,6 +11142,9 @@
   --newtone-selection-fill: var(--newtone-color-contrast-system-accent-42);
   --newtone-selection-text: var(--newtone-color-system-neutral-0);
   --newtone-selection-border: transparent;
+  --newtone-selection-mark-fill: var(--newtone-color-contrast-system-support-8);
+  --newtone-selection-mark-text: var(--newtone-color-contrast-system-support-8);
+  --newtone-selection-mark-border: var(--newtone-color-contrast-system-support-8);
   --newtone-signage-neutral-fill: var(--newtone-color-contrast-system-neutral-10);
   --newtone-signage-neutral-text: var(--newtone-color-contrast-system-neutral-34);
   --newtone-signage-neutral-border: transparent;
@@ -11066,7 +11321,7 @@
   --newtone-checkbox-group-option-text: var(--newtone-role-text-primary);
   --newtone-checkbox-group-option-disabled-text: var(--newtone-role-text-disabled);
   --newtone-checkbox-group-box-fill: var(--newtone-role-text-accent);
-  --newtone-checkbox-group-focus-ring: var(--newtone-role-text-accent);
+  --newtone-checkbox-group-focus-ring: var(--newtone-focus-focus-ring);
   --newtone-control-primary-rest-fill: transparent;
   --newtone-control-primary-rest-text: var(--newtone-color-contrast-system-neutral-9);
   --newtone-control-primary-rest-border: var(--newtone-color-contrast-system-accent-28);
@@ -11162,9 +11417,14 @@
   --newtone-file-field-button-disabled-text: var(--newtone-role-text-disabled);
   --newtone-file-field-button-disabled-border: var(--newtone-role-divider-secondary);
   --newtone-file-field-input-text: var(--newtone-role-text-secondary);
-  --newtone-file-field-focus-ring: var(--newtone-role-text-accent);
+  --newtone-file-field-focus-ring: var(--newtone-focus-focus-ring);
+  --newtone-focus-focus-ring: var(--newtone-color-contrast-system-support-10);
   --newtone-framed-icon-fill: var(--newtone-role-surface-secondary);
   --newtone-framed-icon-text: var(--newtone-role-text-accent);
+  --newtone-here-text: var(--newtone-color-contrast-system-support-10);
+  --newtone-here-border: var(--newtone-color-contrast-system-support-10);
+  --newtone-highlight-fill: var(--newtone-color-contrast-system-support-10);
+  --newtone-highlight-text: var(--newtone-color-system-neutral-50);
   --newtone-icon-link-rest-text: var(--newtone-role-text-secondary);
   --newtone-icon-link-hover-text: var(--newtone-role-text-accent);
   --newtone-icon-link-focus-ring: var(--newtone-color-contrast-system-neutral-4);
@@ -11182,6 +11442,7 @@
   --newtone-link-standalone-pressed-text: var(--newtone-color-contrast-system-neutral-4);
   --newtone-link-standalone-pressed-border: var(--newtone-color-contrast-system-neutral-4);
   --newtone-link-standalone-focus-ring: var(--newtone-color-contrast-system-neutral-4);
+  --newtone-link-plain-text: var(--newtone-color-contrast-system-support-10);
   --newtone-logo-primary-fill: var(--newtone-color-contrast-system-accent-4);
   --newtone-logo-primary-text: transparent;
   --newtone-logo-primary-border: transparent;
@@ -11226,6 +11487,8 @@
   --newtone-navbar-link-here-focus-ring: var(--newtone-color-contrast-system-neutral-4);
   --newtone-navbar-bar-fill: var(--newtone-color-contrast-system-accent-34);
   --newtone-navbar-bar-border: var(--newtone-role-divider-secondary);
+  --newtone-notification-fill: var(--newtone-color-contrast-system-support-10);
+  --newtone-notification-text: var(--newtone-role-surface-primary);
   --newtone-numbered-list-marker-text: var(--newtone-role-text-accent);
   --newtone-quick-action-rest-fill: var(--newtone-color-contrast-system-accent-34);
   --newtone-quick-action-rest-text: var(--newtone-color-contrast-system-neutral-6);
@@ -11248,6 +11511,9 @@
   --newtone-selection-fill: var(--newtone-color-contrast-system-accent-44);
   --newtone-selection-text: var(--newtone-color-system-neutral-0);
   --newtone-selection-border: transparent;
+  --newtone-selection-mark-fill: var(--newtone-color-contrast-system-support-10);
+  --newtone-selection-mark-text: var(--newtone-color-contrast-system-support-10);
+  --newtone-selection-mark-border: var(--newtone-color-contrast-system-support-10);
   --newtone-signage-neutral-fill: var(--newtone-color-contrast-system-neutral-12);
   --newtone-signage-neutral-text: var(--newtone-color-contrast-system-neutral-36);
   --newtone-signage-neutral-border: transparent;
@@ -11424,7 +11690,7 @@
   --newtone-checkbox-group-option-text: var(--newtone-role-text-primary);
   --newtone-checkbox-group-option-disabled-text: var(--newtone-role-text-disabled);
   --newtone-checkbox-group-box-fill: var(--newtone-role-text-accent);
-  --newtone-checkbox-group-focus-ring: var(--newtone-role-text-accent);
+  --newtone-checkbox-group-focus-ring: var(--newtone-focus-focus-ring);
   --newtone-control-primary-rest-fill: transparent;
   --newtone-control-primary-rest-text: var(--newtone-color-contrast-system-neutral-16);
   --newtone-control-primary-rest-border: var(--newtone-color-contrast-system-neutral-40);
@@ -11520,9 +11786,14 @@
   --newtone-file-field-button-disabled-text: var(--newtone-role-text-disabled);
   --newtone-file-field-button-disabled-border: var(--newtone-role-divider-secondary);
   --newtone-file-field-input-text: var(--newtone-role-text-secondary);
-  --newtone-file-field-focus-ring: var(--newtone-role-text-accent);
+  --newtone-file-field-focus-ring: var(--newtone-focus-focus-ring);
+  --newtone-focus-focus-ring: var(--newtone-color-contrast-system-accent-16);
   --newtone-framed-icon-fill: var(--newtone-role-surface-secondary);
   --newtone-framed-icon-text: var(--newtone-role-text-accent);
+  --newtone-here-text: var(--newtone-color-contrast-system-accent-16);
+  --newtone-here-border: var(--newtone-color-contrast-system-accent-16);
+  --newtone-highlight-fill: var(--newtone-color-contrast-system-accent-34);
+  --newtone-highlight-text: var(--newtone-color-system-neutral-0);
   --newtone-icon-link-rest-text: var(--newtone-role-text-secondary);
   --newtone-icon-link-hover-text: var(--newtone-role-text-accent);
   --newtone-icon-link-focus-ring: var(--newtone-color-contrast-system-accent-26);
@@ -11540,6 +11811,7 @@
   --newtone-link-standalone-pressed-text: var(--newtone-color-contrast-system-accent-10);
   --newtone-link-standalone-pressed-border: var(--newtone-color-contrast-system-accent-10);
   --newtone-link-standalone-focus-ring: var(--newtone-color-contrast-system-accent-26);
+  --newtone-link-plain-text: var(--newtone-color-contrast-system-accent-16);
   --newtone-logo-primary-fill: var(--newtone-color-contrast-system-neutral-0);
   --newtone-logo-primary-text: transparent;
   --newtone-logo-primary-border: transparent;
@@ -11584,6 +11856,8 @@
   --newtone-navbar-link-here-focus-ring: var(--newtone-color-contrast-system-accent-26);
   --newtone-navbar-bar-fill: var(--newtone-color-contrast-system-neutral-46);
   --newtone-navbar-bar-border: var(--newtone-role-divider-secondary);
+  --newtone-notification-fill: var(--newtone-color-contrast-system-accent-16);
+  --newtone-notification-text: var(--newtone-role-surface-primary);
   --newtone-numbered-list-marker-text: var(--newtone-role-text-accent);
   --newtone-quick-action-rest-fill: var(--newtone-color-contrast-system-neutral-46);
   --newtone-quick-action-rest-text: var(--newtone-color-contrast-system-neutral-6);
@@ -11606,6 +11880,9 @@
   --newtone-selection-fill: var(--newtone-color-contrast-system-accent-34);
   --newtone-selection-text: var(--newtone-color-system-neutral-0);
   --newtone-selection-border: transparent;
+  --newtone-selection-mark-fill: var(--newtone-color-contrast-system-accent-16);
+  --newtone-selection-mark-text: var(--newtone-color-contrast-system-accent-16);
+  --newtone-selection-mark-border: var(--newtone-color-contrast-system-accent-16);
   --newtone-signage-neutral-fill: var(--newtone-color-contrast-system-neutral-32);
   --newtone-signage-neutral-text: var(--newtone-color-contrast-system-neutral-8);
   --newtone-signage-neutral-border: transparent;
@@ -11782,7 +12059,7 @@
   --newtone-checkbox-group-option-text: var(--newtone-role-text-primary);
   --newtone-checkbox-group-option-disabled-text: var(--newtone-role-text-disabled);
   --newtone-checkbox-group-box-fill: var(--newtone-role-text-accent);
-  --newtone-checkbox-group-focus-ring: var(--newtone-role-text-accent);
+  --newtone-checkbox-group-focus-ring: var(--newtone-focus-focus-ring);
   --newtone-control-primary-rest-fill: transparent;
   --newtone-control-primary-rest-text: var(--newtone-color-contrast-system-neutral-18);
   --newtone-control-primary-rest-border: var(--newtone-color-contrast-system-neutral-42);
@@ -11878,9 +12155,14 @@
   --newtone-file-field-button-disabled-text: var(--newtone-role-text-disabled);
   --newtone-file-field-button-disabled-border: var(--newtone-role-divider-secondary);
   --newtone-file-field-input-text: var(--newtone-role-text-secondary);
-  --newtone-file-field-focus-ring: var(--newtone-role-text-accent);
+  --newtone-file-field-focus-ring: var(--newtone-focus-focus-ring);
+  --newtone-focus-focus-ring: var(--newtone-color-contrast-system-accent-18);
   --newtone-framed-icon-fill: var(--newtone-role-surface-secondary);
   --newtone-framed-icon-text: var(--newtone-role-text-accent);
+  --newtone-here-text: var(--newtone-color-contrast-system-accent-18);
+  --newtone-here-border: var(--newtone-color-contrast-system-accent-18);
+  --newtone-highlight-fill: var(--newtone-color-contrast-system-accent-36);
+  --newtone-highlight-text: var(--newtone-color-system-neutral-0);
   --newtone-icon-link-rest-text: var(--newtone-role-text-secondary);
   --newtone-icon-link-hover-text: var(--newtone-role-text-accent);
   --newtone-icon-link-focus-ring: var(--newtone-color-contrast-system-accent-28);
@@ -11898,6 +12180,7 @@
   --newtone-link-standalone-pressed-text: var(--newtone-color-contrast-system-accent-12);
   --newtone-link-standalone-pressed-border: var(--newtone-color-contrast-system-accent-12);
   --newtone-link-standalone-focus-ring: var(--newtone-color-contrast-system-accent-28);
+  --newtone-link-plain-text: var(--newtone-color-contrast-system-accent-18);
   --newtone-logo-primary-fill: var(--newtone-color-contrast-system-neutral-2);
   --newtone-logo-primary-text: transparent;
   --newtone-logo-primary-border: transparent;
@@ -11942,6 +12225,8 @@
   --newtone-navbar-link-here-focus-ring: var(--newtone-color-contrast-system-accent-28);
   --newtone-navbar-bar-fill: var(--newtone-color-contrast-system-neutral-48);
   --newtone-navbar-bar-border: var(--newtone-role-divider-secondary);
+  --newtone-notification-fill: var(--newtone-color-contrast-system-accent-18);
+  --newtone-notification-text: var(--newtone-role-surface-primary);
   --newtone-numbered-list-marker-text: var(--newtone-role-text-accent);
   --newtone-quick-action-rest-fill: var(--newtone-color-contrast-system-neutral-48);
   --newtone-quick-action-rest-text: var(--newtone-color-contrast-system-neutral-8);
@@ -11964,6 +12249,9 @@
   --newtone-selection-fill: var(--newtone-color-contrast-system-accent-36);
   --newtone-selection-text: var(--newtone-color-system-neutral-0);
   --newtone-selection-border: transparent;
+  --newtone-selection-mark-fill: var(--newtone-color-contrast-system-accent-18);
+  --newtone-selection-mark-text: var(--newtone-color-contrast-system-accent-18);
+  --newtone-selection-mark-border: var(--newtone-color-contrast-system-accent-18);
   --newtone-signage-neutral-fill: var(--newtone-color-contrast-system-neutral-34);
   --newtone-signage-neutral-text: var(--newtone-color-contrast-system-neutral-10);
   --newtone-signage-neutral-border: transparent;
@@ -12140,7 +12428,7 @@
   --newtone-checkbox-group-option-text: var(--newtone-role-text-primary);
   --newtone-checkbox-group-option-disabled-text: var(--newtone-role-text-disabled);
   --newtone-checkbox-group-box-fill: var(--newtone-role-text-accent);
-  --newtone-checkbox-group-focus-ring: var(--newtone-role-text-accent);
+  --newtone-checkbox-group-focus-ring: var(--newtone-focus-focus-ring);
   --newtone-control-primary-rest-fill: transparent;
   --newtone-control-primary-rest-text: var(--newtone-color-contrast-system-neutral-20);
   --newtone-control-primary-rest-border: var(--newtone-color-contrast-system-neutral-44);
@@ -12236,9 +12524,14 @@
   --newtone-file-field-button-disabled-text: var(--newtone-role-text-disabled);
   --newtone-file-field-button-disabled-border: var(--newtone-role-divider-secondary);
   --newtone-file-field-input-text: var(--newtone-role-text-secondary);
-  --newtone-file-field-focus-ring: var(--newtone-role-text-accent);
+  --newtone-file-field-focus-ring: var(--newtone-focus-focus-ring);
+  --newtone-focus-focus-ring: var(--newtone-color-contrast-system-accent-20);
   --newtone-framed-icon-fill: var(--newtone-role-surface-secondary);
   --newtone-framed-icon-text: var(--newtone-role-text-accent);
+  --newtone-here-text: var(--newtone-color-contrast-system-accent-20);
+  --newtone-here-border: var(--newtone-color-contrast-system-accent-20);
+  --newtone-highlight-fill: var(--newtone-color-contrast-system-accent-38);
+  --newtone-highlight-text: var(--newtone-color-system-neutral-0);
   --newtone-icon-link-rest-text: var(--newtone-role-text-secondary);
   --newtone-icon-link-hover-text: var(--newtone-role-text-accent);
   --newtone-icon-link-focus-ring: var(--newtone-color-contrast-system-accent-30);
@@ -12256,6 +12549,7 @@
   --newtone-link-standalone-pressed-text: var(--newtone-color-contrast-system-accent-14);
   --newtone-link-standalone-pressed-border: var(--newtone-color-contrast-system-accent-14);
   --newtone-link-standalone-focus-ring: var(--newtone-color-contrast-system-accent-30);
+  --newtone-link-plain-text: var(--newtone-color-contrast-system-accent-20);
   --newtone-logo-primary-fill: var(--newtone-color-contrast-system-neutral-4);
   --newtone-logo-primary-text: transparent;
   --newtone-logo-primary-border: transparent;
@@ -12300,6 +12594,8 @@
   --newtone-navbar-link-here-focus-ring: var(--newtone-color-contrast-system-accent-30);
   --newtone-navbar-bar-fill: var(--newtone-color-contrast-system-neutral-50);
   --newtone-navbar-bar-border: var(--newtone-role-divider-secondary);
+  --newtone-notification-fill: var(--newtone-color-contrast-system-accent-20);
+  --newtone-notification-text: var(--newtone-role-surface-primary);
   --newtone-numbered-list-marker-text: var(--newtone-role-text-accent);
   --newtone-quick-action-rest-fill: var(--newtone-color-contrast-system-neutral-50);
   --newtone-quick-action-rest-text: var(--newtone-color-contrast-system-neutral-10);
@@ -12322,6 +12618,9 @@
   --newtone-selection-fill: var(--newtone-color-contrast-system-accent-38);
   --newtone-selection-text: var(--newtone-color-system-neutral-0);
   --newtone-selection-border: transparent;
+  --newtone-selection-mark-fill: var(--newtone-color-contrast-system-accent-20);
+  --newtone-selection-mark-text: var(--newtone-color-contrast-system-accent-20);
+  --newtone-selection-mark-border: var(--newtone-color-contrast-system-accent-20);
   --newtone-signage-neutral-fill: var(--newtone-color-contrast-system-neutral-36);
   --newtone-signage-neutral-text: var(--newtone-color-contrast-system-neutral-12);
   --newtone-signage-neutral-border: transparent;
@@ -12498,7 +12797,7 @@
   --newtone-checkbox-group-option-text: var(--newtone-role-text-primary);
   --newtone-checkbox-group-option-disabled-text: var(--newtone-role-text-disabled);
   --newtone-checkbox-group-box-fill: var(--newtone-role-text-accent);
-  --newtone-checkbox-group-focus-ring: var(--newtone-role-text-accent);
+  --newtone-checkbox-group-focus-ring: var(--newtone-focus-focus-ring);
   --newtone-control-primary-rest-fill: transparent;
   --newtone-control-primary-rest-text: var(--newtone-color-contrast-system-neutral-16);
   --newtone-control-primary-rest-border: var(--newtone-color-contrast-system-neutral-40);
@@ -12594,9 +12893,14 @@
   --newtone-file-field-button-disabled-text: var(--newtone-role-text-disabled);
   --newtone-file-field-button-disabled-border: var(--newtone-role-divider-secondary);
   --newtone-file-field-input-text: var(--newtone-role-text-secondary);
-  --newtone-file-field-focus-ring: var(--newtone-role-text-accent);
+  --newtone-file-field-focus-ring: var(--newtone-focus-focus-ring);
+  --newtone-focus-focus-ring: var(--newtone-color-contrast-system-accent-22);
   --newtone-framed-icon-fill: var(--newtone-role-surface-secondary);
   --newtone-framed-icon-text: var(--newtone-role-text-accent);
+  --newtone-here-text: var(--newtone-color-contrast-system-accent-22);
+  --newtone-here-border: var(--newtone-color-contrast-system-accent-22);
+  --newtone-highlight-fill: var(--newtone-color-contrast-system-accent-40);
+  --newtone-highlight-text: var(--newtone-color-system-neutral-0);
   --newtone-icon-link-rest-text: var(--newtone-role-text-secondary);
   --newtone-icon-link-hover-text: var(--newtone-role-text-accent);
   --newtone-icon-link-focus-ring: var(--newtone-color-contrast-system-accent-26);
@@ -12614,6 +12918,7 @@
   --newtone-link-standalone-pressed-text: var(--newtone-color-contrast-system-accent-0);
   --newtone-link-standalone-pressed-border: var(--newtone-color-contrast-system-accent-0);
   --newtone-link-standalone-focus-ring: var(--newtone-color-contrast-system-accent-26);
+  --newtone-link-plain-text: var(--newtone-color-contrast-system-accent-22);
   --newtone-logo-primary-fill: var(--newtone-color-contrast-system-neutral-6);
   --newtone-logo-primary-text: transparent;
   --newtone-logo-primary-border: transparent;
@@ -12658,6 +12963,8 @@
   --newtone-navbar-link-here-focus-ring: var(--newtone-color-contrast-system-accent-26);
   --newtone-navbar-bar-fill: var(--newtone-color-contrast-system-neutral-46);
   --newtone-navbar-bar-border: var(--newtone-role-divider-secondary);
+  --newtone-notification-fill: var(--newtone-color-contrast-system-accent-22);
+  --newtone-notification-text: var(--newtone-role-surface-primary);
   --newtone-numbered-list-marker-text: var(--newtone-role-text-accent);
   --newtone-quick-action-rest-fill: var(--newtone-color-contrast-system-neutral-46);
   --newtone-quick-action-rest-text: var(--newtone-color-contrast-system-neutral-6);
@@ -12680,6 +12987,9 @@
   --newtone-selection-fill: var(--newtone-color-contrast-system-accent-40);
   --newtone-selection-text: var(--newtone-color-system-neutral-0);
   --newtone-selection-border: transparent;
+  --newtone-selection-mark-fill: var(--newtone-color-contrast-system-accent-22);
+  --newtone-selection-mark-text: var(--newtone-color-contrast-system-accent-22);
+  --newtone-selection-mark-border: var(--newtone-color-contrast-system-accent-22);
   --newtone-signage-neutral-fill: var(--newtone-color-contrast-system-neutral-40);
   --newtone-signage-neutral-text: var(--newtone-color-contrast-system-neutral-16);
   --newtone-signage-neutral-border: transparent;
@@ -12856,7 +13166,7 @@
   --newtone-checkbox-group-option-text: var(--newtone-role-text-primary);
   --newtone-checkbox-group-option-disabled-text: var(--newtone-role-text-disabled);
   --newtone-checkbox-group-box-fill: var(--newtone-role-text-accent);
-  --newtone-checkbox-group-focus-ring: var(--newtone-role-text-accent);
+  --newtone-checkbox-group-focus-ring: var(--newtone-focus-focus-ring);
   --newtone-control-primary-rest-fill: transparent;
   --newtone-control-primary-rest-text: var(--newtone-color-contrast-system-neutral-18);
   --newtone-control-primary-rest-border: var(--newtone-color-contrast-system-neutral-42);
@@ -12952,9 +13262,14 @@
   --newtone-file-field-button-disabled-text: var(--newtone-role-text-disabled);
   --newtone-file-field-button-disabled-border: var(--newtone-role-divider-secondary);
   --newtone-file-field-input-text: var(--newtone-role-text-secondary);
-  --newtone-file-field-focus-ring: var(--newtone-role-text-accent);
+  --newtone-file-field-focus-ring: var(--newtone-focus-focus-ring);
+  --newtone-focus-focus-ring: var(--newtone-color-contrast-system-accent-24);
   --newtone-framed-icon-fill: var(--newtone-role-surface-secondary);
   --newtone-framed-icon-text: var(--newtone-role-text-accent);
+  --newtone-here-text: var(--newtone-color-contrast-system-accent-24);
+  --newtone-here-border: var(--newtone-color-contrast-system-accent-24);
+  --newtone-highlight-fill: var(--newtone-color-contrast-system-accent-42);
+  --newtone-highlight-text: var(--newtone-color-system-neutral-0);
   --newtone-icon-link-rest-text: var(--newtone-role-text-secondary);
   --newtone-icon-link-hover-text: var(--newtone-role-text-accent);
   --newtone-icon-link-focus-ring: var(--newtone-color-contrast-system-accent-28);
@@ -12972,6 +13287,7 @@
   --newtone-link-standalone-pressed-text: var(--newtone-color-contrast-system-accent-2);
   --newtone-link-standalone-pressed-border: var(--newtone-color-contrast-system-accent-2);
   --newtone-link-standalone-focus-ring: var(--newtone-color-contrast-system-accent-28);
+  --newtone-link-plain-text: var(--newtone-color-contrast-system-accent-24);
   --newtone-logo-primary-fill: var(--newtone-color-contrast-system-neutral-8);
   --newtone-logo-primary-text: transparent;
   --newtone-logo-primary-border: transparent;
@@ -13016,6 +13332,8 @@
   --newtone-navbar-link-here-focus-ring: var(--newtone-color-contrast-system-accent-28);
   --newtone-navbar-bar-fill: var(--newtone-color-contrast-system-neutral-48);
   --newtone-navbar-bar-border: var(--newtone-role-divider-secondary);
+  --newtone-notification-fill: var(--newtone-color-contrast-system-accent-24);
+  --newtone-notification-text: var(--newtone-role-surface-primary);
   --newtone-numbered-list-marker-text: var(--newtone-role-text-accent);
   --newtone-quick-action-rest-fill: var(--newtone-color-contrast-system-neutral-48);
   --newtone-quick-action-rest-text: var(--newtone-color-contrast-system-neutral-8);
@@ -13038,6 +13356,9 @@
   --newtone-selection-fill: var(--newtone-color-contrast-system-accent-42);
   --newtone-selection-text: var(--newtone-color-system-neutral-0);
   --newtone-selection-border: transparent;
+  --newtone-selection-mark-fill: var(--newtone-color-contrast-system-accent-24);
+  --newtone-selection-mark-text: var(--newtone-color-contrast-system-accent-24);
+  --newtone-selection-mark-border: var(--newtone-color-contrast-system-accent-24);
   --newtone-signage-neutral-fill: var(--newtone-color-contrast-system-neutral-42);
   --newtone-signage-neutral-text: var(--newtone-color-contrast-system-neutral-18);
   --newtone-signage-neutral-border: transparent;
@@ -13214,7 +13535,7 @@
   --newtone-checkbox-group-option-text: var(--newtone-role-text-primary);
   --newtone-checkbox-group-option-disabled-text: var(--newtone-role-text-disabled);
   --newtone-checkbox-group-box-fill: var(--newtone-role-text-accent);
-  --newtone-checkbox-group-focus-ring: var(--newtone-role-text-accent);
+  --newtone-checkbox-group-focus-ring: var(--newtone-focus-focus-ring);
   --newtone-control-primary-rest-fill: transparent;
   --newtone-control-primary-rest-text: var(--newtone-color-contrast-system-neutral-20);
   --newtone-control-primary-rest-border: var(--newtone-color-contrast-system-neutral-44);
@@ -13310,9 +13631,14 @@
   --newtone-file-field-button-disabled-text: var(--newtone-role-text-disabled);
   --newtone-file-field-button-disabled-border: var(--newtone-role-divider-secondary);
   --newtone-file-field-input-text: var(--newtone-role-text-secondary);
-  --newtone-file-field-focus-ring: var(--newtone-role-text-accent);
+  --newtone-file-field-focus-ring: var(--newtone-focus-focus-ring);
+  --newtone-focus-focus-ring: var(--newtone-color-contrast-system-accent-26);
   --newtone-framed-icon-fill: var(--newtone-role-surface-secondary);
   --newtone-framed-icon-text: var(--newtone-role-text-accent);
+  --newtone-here-text: var(--newtone-color-contrast-system-accent-26);
+  --newtone-here-border: var(--newtone-color-contrast-system-accent-26);
+  --newtone-highlight-fill: var(--newtone-color-contrast-system-accent-44);
+  --newtone-highlight-text: var(--newtone-color-system-neutral-0);
   --newtone-icon-link-rest-text: var(--newtone-role-text-secondary);
   --newtone-icon-link-hover-text: var(--newtone-role-text-accent);
   --newtone-icon-link-focus-ring: var(--newtone-color-contrast-system-accent-30);
@@ -13330,6 +13656,7 @@
   --newtone-link-standalone-pressed-text: var(--newtone-color-contrast-system-accent-4);
   --newtone-link-standalone-pressed-border: var(--newtone-color-contrast-system-accent-4);
   --newtone-link-standalone-focus-ring: var(--newtone-color-contrast-system-accent-30);
+  --newtone-link-plain-text: var(--newtone-color-contrast-system-accent-26);
   --newtone-logo-primary-fill: var(--newtone-color-contrast-system-neutral-10);
   --newtone-logo-primary-text: transparent;
   --newtone-logo-primary-border: transparent;
@@ -13374,6 +13701,8 @@
   --newtone-navbar-link-here-focus-ring: var(--newtone-color-contrast-system-accent-30);
   --newtone-navbar-bar-fill: var(--newtone-color-contrast-system-neutral-50);
   --newtone-navbar-bar-border: var(--newtone-role-divider-secondary);
+  --newtone-notification-fill: var(--newtone-color-contrast-system-accent-26);
+  --newtone-notification-text: var(--newtone-role-surface-primary);
   --newtone-numbered-list-marker-text: var(--newtone-role-text-accent);
   --newtone-quick-action-rest-fill: var(--newtone-color-contrast-system-neutral-50);
   --newtone-quick-action-rest-text: var(--newtone-color-contrast-system-neutral-10);
@@ -13396,6 +13725,9 @@
   --newtone-selection-fill: var(--newtone-color-contrast-system-accent-44);
   --newtone-selection-text: var(--newtone-color-system-neutral-0);
   --newtone-selection-border: transparent;
+  --newtone-selection-mark-fill: var(--newtone-color-contrast-system-accent-26);
+  --newtone-selection-mark-text: var(--newtone-color-contrast-system-accent-26);
+  --newtone-selection-mark-border: var(--newtone-color-contrast-system-accent-26);
   --newtone-signage-neutral-fill: var(--newtone-color-contrast-system-neutral-44);
   --newtone-signage-neutral-text: var(--newtone-color-contrast-system-neutral-20);
   --newtone-signage-neutral-border: transparent;
@@ -13572,7 +13904,7 @@
   --newtone-checkbox-group-option-text: var(--newtone-role-text-primary);
   --newtone-checkbox-group-option-disabled-text: var(--newtone-role-text-disabled);
   --newtone-checkbox-group-box-fill: var(--newtone-role-text-accent);
-  --newtone-checkbox-group-focus-ring: var(--newtone-role-text-accent);
+  --newtone-checkbox-group-focus-ring: var(--newtone-focus-focus-ring);
   --newtone-control-primary-rest-fill: transparent;
   --newtone-control-primary-rest-text: var(--newtone-color-contrast-system-accent-16);
   --newtone-control-primary-rest-border: var(--newtone-color-contrast-system-accent-38);
@@ -13668,9 +14000,14 @@
   --newtone-file-field-button-disabled-text: var(--newtone-role-text-disabled);
   --newtone-file-field-button-disabled-border: var(--newtone-role-divider-secondary);
   --newtone-file-field-input-text: var(--newtone-role-text-secondary);
-  --newtone-file-field-focus-ring: var(--newtone-role-text-accent);
+  --newtone-file-field-focus-ring: var(--newtone-focus-focus-ring);
+  --newtone-focus-focus-ring: var(--newtone-color-contrast-system-support-16);
   --newtone-framed-icon-fill: var(--newtone-role-surface-secondary);
   --newtone-framed-icon-text: var(--newtone-role-text-accent);
+  --newtone-here-text: var(--newtone-color-contrast-system-support-16);
+  --newtone-here-border: var(--newtone-color-contrast-system-support-16);
+  --newtone-highlight-fill: var(--newtone-color-contrast-system-accent-34);
+  --newtone-highlight-text: var(--newtone-color-system-neutral-0);
   --newtone-icon-link-rest-text: var(--newtone-role-text-secondary);
   --newtone-icon-link-hover-text: var(--newtone-role-text-accent);
   --newtone-icon-link-focus-ring: var(--newtone-color-contrast-system-accent-22);
@@ -13688,6 +14025,7 @@
   --newtone-link-standalone-pressed-text: var(--newtone-color-contrast-system-accent-0);
   --newtone-link-standalone-pressed-border: var(--newtone-color-contrast-system-accent-0);
   --newtone-link-standalone-focus-ring: var(--newtone-color-contrast-system-accent-22);
+  --newtone-link-plain-text: var(--newtone-color-contrast-system-support-16);
   --newtone-logo-primary-fill: var(--newtone-color-contrast-system-neutral-0);
   --newtone-logo-primary-text: transparent;
   --newtone-logo-primary-border: transparent;
@@ -13732,6 +14070,8 @@
   --newtone-navbar-link-here-focus-ring: var(--newtone-color-contrast-system-accent-22);
   --newtone-navbar-bar-fill: var(--newtone-color-contrast-system-accent-40);
   --newtone-navbar-bar-border: var(--newtone-role-divider-secondary);
+  --newtone-notification-fill: var(--newtone-color-contrast-system-support-16);
+  --newtone-notification-text: var(--newtone-role-surface-primary);
   --newtone-numbered-list-marker-text: var(--newtone-role-text-accent);
   --newtone-quick-action-rest-fill: var(--newtone-color-contrast-system-accent-40);
   --newtone-quick-action-rest-text: var(--newtone-color-contrast-system-accent-6);
@@ -13754,6 +14094,9 @@
   --newtone-selection-fill: var(--newtone-color-contrast-system-accent-34);
   --newtone-selection-text: var(--newtone-color-system-neutral-0);
   --newtone-selection-border: transparent;
+  --newtone-selection-mark-fill: var(--newtone-color-contrast-system-support-16);
+  --newtone-selection-mark-text: var(--newtone-color-contrast-system-support-16);
+  --newtone-selection-mark-border: var(--newtone-color-contrast-system-support-16);
   --newtone-signage-neutral-fill: var(--newtone-color-contrast-system-neutral-36);
   --newtone-signage-neutral-text: var(--newtone-color-contrast-system-neutral-12);
   --newtone-signage-neutral-border: transparent;
@@ -13930,7 +14273,7 @@
   --newtone-checkbox-group-option-text: var(--newtone-role-text-primary);
   --newtone-checkbox-group-option-disabled-text: var(--newtone-role-text-disabled);
   --newtone-checkbox-group-box-fill: var(--newtone-role-text-accent);
-  --newtone-checkbox-group-focus-ring: var(--newtone-role-text-accent);
+  --newtone-checkbox-group-focus-ring: var(--newtone-focus-focus-ring);
   --newtone-control-primary-rest-fill: transparent;
   --newtone-control-primary-rest-text: var(--newtone-color-contrast-system-accent-18);
   --newtone-control-primary-rest-border: var(--newtone-color-contrast-system-accent-40);
@@ -14026,9 +14369,14 @@
   --newtone-file-field-button-disabled-text: var(--newtone-role-text-disabled);
   --newtone-file-field-button-disabled-border: var(--newtone-role-divider-secondary);
   --newtone-file-field-input-text: var(--newtone-role-text-secondary);
-  --newtone-file-field-focus-ring: var(--newtone-role-text-accent);
+  --newtone-file-field-focus-ring: var(--newtone-focus-focus-ring);
+  --newtone-focus-focus-ring: var(--newtone-color-contrast-system-support-18);
   --newtone-framed-icon-fill: var(--newtone-role-surface-secondary);
   --newtone-framed-icon-text: var(--newtone-role-text-accent);
+  --newtone-here-text: var(--newtone-color-contrast-system-support-18);
+  --newtone-here-border: var(--newtone-color-contrast-system-support-18);
+  --newtone-highlight-fill: var(--newtone-color-contrast-system-accent-36);
+  --newtone-highlight-text: var(--newtone-color-system-neutral-0);
   --newtone-icon-link-rest-text: var(--newtone-role-text-secondary);
   --newtone-icon-link-hover-text: var(--newtone-role-text-accent);
   --newtone-icon-link-focus-ring: var(--newtone-color-contrast-system-accent-24);
@@ -14046,6 +14394,7 @@
   --newtone-link-standalone-pressed-text: var(--newtone-color-contrast-system-accent-2);
   --newtone-link-standalone-pressed-border: var(--newtone-color-contrast-system-accent-2);
   --newtone-link-standalone-focus-ring: var(--newtone-color-contrast-system-accent-24);
+  --newtone-link-plain-text: var(--newtone-color-contrast-system-support-18);
   --newtone-logo-primary-fill: var(--newtone-color-contrast-system-neutral-2);
   --newtone-logo-primary-text: transparent;
   --newtone-logo-primary-border: transparent;
@@ -14090,6 +14439,8 @@
   --newtone-navbar-link-here-focus-ring: var(--newtone-color-contrast-system-accent-24);
   --newtone-navbar-bar-fill: var(--newtone-color-contrast-system-accent-42);
   --newtone-navbar-bar-border: var(--newtone-role-divider-secondary);
+  --newtone-notification-fill: var(--newtone-color-contrast-system-support-18);
+  --newtone-notification-text: var(--newtone-role-surface-primary);
   --newtone-numbered-list-marker-text: var(--newtone-role-text-accent);
   --newtone-quick-action-rest-fill: var(--newtone-color-contrast-system-accent-42);
   --newtone-quick-action-rest-text: var(--newtone-color-contrast-system-accent-8);
@@ -14112,6 +14463,9 @@
   --newtone-selection-fill: var(--newtone-color-contrast-system-accent-36);
   --newtone-selection-text: var(--newtone-color-system-neutral-0);
   --newtone-selection-border: transparent;
+  --newtone-selection-mark-fill: var(--newtone-color-contrast-system-support-18);
+  --newtone-selection-mark-text: var(--newtone-color-contrast-system-support-18);
+  --newtone-selection-mark-border: var(--newtone-color-contrast-system-support-18);
   --newtone-signage-neutral-fill: var(--newtone-color-contrast-system-neutral-38);
   --newtone-signage-neutral-text: var(--newtone-color-contrast-system-neutral-14);
   --newtone-signage-neutral-border: transparent;
@@ -14288,7 +14642,7 @@
   --newtone-checkbox-group-option-text: var(--newtone-role-text-primary);
   --newtone-checkbox-group-option-disabled-text: var(--newtone-role-text-disabled);
   --newtone-checkbox-group-box-fill: var(--newtone-role-text-accent);
-  --newtone-checkbox-group-focus-ring: var(--newtone-role-text-accent);
+  --newtone-checkbox-group-focus-ring: var(--newtone-focus-focus-ring);
   --newtone-control-primary-rest-fill: transparent;
   --newtone-control-primary-rest-text: var(--newtone-color-contrast-system-accent-20);
   --newtone-control-primary-rest-border: var(--newtone-color-contrast-system-accent-42);
@@ -14384,9 +14738,14 @@
   --newtone-file-field-button-disabled-text: var(--newtone-role-text-disabled);
   --newtone-file-field-button-disabled-border: var(--newtone-role-divider-secondary);
   --newtone-file-field-input-text: var(--newtone-role-text-secondary);
-  --newtone-file-field-focus-ring: var(--newtone-role-text-accent);
+  --newtone-file-field-focus-ring: var(--newtone-focus-focus-ring);
+  --newtone-focus-focus-ring: var(--newtone-color-contrast-system-support-20);
   --newtone-framed-icon-fill: var(--newtone-role-surface-secondary);
   --newtone-framed-icon-text: var(--newtone-role-text-accent);
+  --newtone-here-text: var(--newtone-color-contrast-system-support-20);
+  --newtone-here-border: var(--newtone-color-contrast-system-support-20);
+  --newtone-highlight-fill: var(--newtone-color-contrast-system-accent-38);
+  --newtone-highlight-text: var(--newtone-color-system-neutral-0);
   --newtone-icon-link-rest-text: var(--newtone-role-text-secondary);
   --newtone-icon-link-hover-text: var(--newtone-role-text-accent);
   --newtone-icon-link-focus-ring: var(--newtone-color-contrast-system-accent-26);
@@ -14404,6 +14763,7 @@
   --newtone-link-standalone-pressed-text: var(--newtone-color-contrast-system-accent-4);
   --newtone-link-standalone-pressed-border: var(--newtone-color-contrast-system-accent-4);
   --newtone-link-standalone-focus-ring: var(--newtone-color-contrast-system-accent-26);
+  --newtone-link-plain-text: var(--newtone-color-contrast-system-support-20);
   --newtone-logo-primary-fill: var(--newtone-color-contrast-system-neutral-4);
   --newtone-logo-primary-text: transparent;
   --newtone-logo-primary-border: transparent;
@@ -14448,6 +14808,8 @@
   --newtone-navbar-link-here-focus-ring: var(--newtone-color-contrast-system-accent-26);
   --newtone-navbar-bar-fill: var(--newtone-color-contrast-system-accent-44);
   --newtone-navbar-bar-border: var(--newtone-role-divider-secondary);
+  --newtone-notification-fill: var(--newtone-color-contrast-system-support-20);
+  --newtone-notification-text: var(--newtone-role-surface-primary);
   --newtone-numbered-list-marker-text: var(--newtone-role-text-accent);
   --newtone-quick-action-rest-fill: var(--newtone-color-contrast-system-accent-44);
   --newtone-quick-action-rest-text: var(--newtone-color-contrast-system-accent-10);
@@ -14470,6 +14832,9 @@
   --newtone-selection-fill: var(--newtone-color-contrast-system-accent-38);
   --newtone-selection-text: var(--newtone-color-system-neutral-0);
   --newtone-selection-border: transparent;
+  --newtone-selection-mark-fill: var(--newtone-color-contrast-system-support-20);
+  --newtone-selection-mark-text: var(--newtone-color-contrast-system-support-20);
+  --newtone-selection-mark-border: var(--newtone-color-contrast-system-support-20);
   --newtone-signage-neutral-fill: var(--newtone-color-contrast-system-neutral-40);
   --newtone-signage-neutral-text: var(--newtone-color-contrast-system-neutral-16);
   --newtone-signage-neutral-border: transparent;
@@ -14646,7 +15011,7 @@
   --newtone-checkbox-group-option-text: var(--newtone-role-text-primary);
   --newtone-checkbox-group-option-disabled-text: var(--newtone-role-text-disabled);
   --newtone-checkbox-group-box-fill: var(--newtone-role-text-accent);
-  --newtone-checkbox-group-focus-ring: var(--newtone-role-text-accent);
+  --newtone-checkbox-group-focus-ring: var(--newtone-focus-focus-ring);
   --newtone-control-primary-rest-fill: transparent;
   --newtone-control-primary-rest-text: var(--newtone-color-contrast-system-neutral-41);
   --newtone-control-primary-rest-border: var(--newtone-color-contrast-system-accent-22);
@@ -14742,9 +15107,14 @@
   --newtone-file-field-button-disabled-text: var(--newtone-role-text-disabled);
   --newtone-file-field-button-disabled-border: var(--newtone-role-divider-secondary);
   --newtone-file-field-input-text: var(--newtone-role-text-secondary);
-  --newtone-file-field-focus-ring: var(--newtone-role-text-accent);
+  --newtone-file-field-focus-ring: var(--newtone-focus-focus-ring);
+  --newtone-focus-focus-ring: var(--newtone-color-contrast-system-support-40);
   --newtone-framed-icon-fill: var(--newtone-role-surface-secondary);
   --newtone-framed-icon-text: var(--newtone-role-text-accent);
+  --newtone-here-text: var(--newtone-color-contrast-system-support-40);
+  --newtone-here-border: var(--newtone-color-contrast-system-support-40);
+  --newtone-highlight-fill: var(--newtone-color-contrast-system-support-40);
+  --newtone-highlight-text: var(--newtone-color-system-neutral-0);
   --newtone-icon-link-rest-text: var(--newtone-role-text-secondary);
   --newtone-icon-link-hover-text: var(--newtone-role-text-accent);
   --newtone-icon-link-focus-ring: var(--newtone-color-contrast-system-neutral-46);
@@ -14762,6 +15132,7 @@
   --newtone-link-standalone-pressed-text: var(--newtone-color-contrast-system-neutral-46);
   --newtone-link-standalone-pressed-border: var(--newtone-color-contrast-system-neutral-46);
   --newtone-link-standalone-focus-ring: var(--newtone-color-contrast-system-neutral-46);
+  --newtone-link-plain-text: var(--newtone-color-contrast-system-support-40);
   --newtone-logo-primary-fill: var(--newtone-color-contrast-system-accent-46);
   --newtone-logo-primary-text: transparent;
   --newtone-logo-primary-border: transparent;
@@ -14806,6 +15177,8 @@
   --newtone-navbar-link-here-focus-ring: var(--newtone-color-contrast-system-neutral-46);
   --newtone-navbar-bar-fill: var(--newtone-color-contrast-system-accent-16);
   --newtone-navbar-bar-border: var(--newtone-role-divider-secondary);
+  --newtone-notification-fill: var(--newtone-color-contrast-system-support-40);
+  --newtone-notification-text: var(--newtone-role-surface-primary);
   --newtone-numbered-list-marker-text: var(--newtone-role-text-accent);
   --newtone-quick-action-rest-fill: var(--newtone-color-contrast-system-accent-16);
   --newtone-quick-action-rest-text: var(--newtone-color-contrast-system-neutral-44);
@@ -14828,6 +15201,9 @@
   --newtone-selection-fill: var(--newtone-color-contrast-system-accent-6);
   --newtone-selection-text: var(--newtone-color-system-neutral-50);
   --newtone-selection-border: transparent;
+  --newtone-selection-mark-fill: var(--newtone-color-contrast-system-support-40);
+  --newtone-selection-mark-text: var(--newtone-color-contrast-system-support-40);
+  --newtone-selection-mark-border: var(--newtone-color-contrast-system-support-40);
   --newtone-signage-neutral-fill: var(--newtone-color-contrast-system-neutral-38);
   --newtone-signage-neutral-text: var(--newtone-color-contrast-system-neutral-14);
   --newtone-signage-neutral-border: transparent;
@@ -15004,7 +15380,7 @@
   --newtone-checkbox-group-option-text: var(--newtone-role-text-primary);
   --newtone-checkbox-group-option-disabled-text: var(--newtone-role-text-disabled);
   --newtone-checkbox-group-box-fill: var(--newtone-role-text-accent);
-  --newtone-checkbox-group-focus-ring: var(--newtone-role-text-accent);
+  --newtone-checkbox-group-focus-ring: var(--newtone-focus-focus-ring);
   --newtone-control-primary-rest-fill: transparent;
   --newtone-control-primary-rest-text: var(--newtone-color-contrast-system-neutral-43);
   --newtone-control-primary-rest-border: var(--newtone-color-contrast-system-accent-24);
@@ -15100,9 +15476,14 @@
   --newtone-file-field-button-disabled-text: var(--newtone-role-text-disabled);
   --newtone-file-field-button-disabled-border: var(--newtone-role-divider-secondary);
   --newtone-file-field-input-text: var(--newtone-role-text-secondary);
-  --newtone-file-field-focus-ring: var(--newtone-role-text-accent);
+  --newtone-file-field-focus-ring: var(--newtone-focus-focus-ring);
+  --newtone-focus-focus-ring: var(--newtone-color-contrast-system-support-42);
   --newtone-framed-icon-fill: var(--newtone-role-surface-secondary);
   --newtone-framed-icon-text: var(--newtone-role-text-accent);
+  --newtone-here-text: var(--newtone-color-contrast-system-support-42);
+  --newtone-here-border: var(--newtone-color-contrast-system-support-42);
+  --newtone-highlight-fill: var(--newtone-color-contrast-system-support-42);
+  --newtone-highlight-text: var(--newtone-color-system-neutral-0);
   --newtone-icon-link-rest-text: var(--newtone-role-text-secondary);
   --newtone-icon-link-hover-text: var(--newtone-role-text-accent);
   --newtone-icon-link-focus-ring: var(--newtone-color-contrast-system-neutral-48);
@@ -15120,6 +15501,7 @@
   --newtone-link-standalone-pressed-text: var(--newtone-color-contrast-system-neutral-48);
   --newtone-link-standalone-pressed-border: var(--newtone-color-contrast-system-neutral-48);
   --newtone-link-standalone-focus-ring: var(--newtone-color-contrast-system-neutral-48);
+  --newtone-link-plain-text: var(--newtone-color-contrast-system-support-42);
   --newtone-logo-primary-fill: var(--newtone-color-contrast-system-accent-48);
   --newtone-logo-primary-text: transparent;
   --newtone-logo-primary-border: transparent;
@@ -15164,6 +15546,8 @@
   --newtone-navbar-link-here-focus-ring: var(--newtone-color-contrast-system-neutral-48);
   --newtone-navbar-bar-fill: var(--newtone-color-contrast-system-accent-18);
   --newtone-navbar-bar-border: var(--newtone-role-divider-secondary);
+  --newtone-notification-fill: var(--newtone-color-contrast-system-support-42);
+  --newtone-notification-text: var(--newtone-role-surface-primary);
   --newtone-numbered-list-marker-text: var(--newtone-role-text-accent);
   --newtone-quick-action-rest-fill: var(--newtone-color-contrast-system-accent-18);
   --newtone-quick-action-rest-text: var(--newtone-color-contrast-system-neutral-46);
@@ -15186,6 +15570,9 @@
   --newtone-selection-fill: var(--newtone-color-contrast-system-accent-8);
   --newtone-selection-text: var(--newtone-color-system-neutral-50);
   --newtone-selection-border: transparent;
+  --newtone-selection-mark-fill: var(--newtone-color-contrast-system-support-42);
+  --newtone-selection-mark-text: var(--newtone-color-contrast-system-support-42);
+  --newtone-selection-mark-border: var(--newtone-color-contrast-system-support-42);
   --newtone-signage-neutral-fill: var(--newtone-color-contrast-system-neutral-40);
   --newtone-signage-neutral-text: var(--newtone-color-contrast-system-neutral-16);
   --newtone-signage-neutral-border: transparent;
@@ -15362,7 +15749,7 @@
   --newtone-checkbox-group-option-text: var(--newtone-role-text-primary);
   --newtone-checkbox-group-option-disabled-text: var(--newtone-role-text-disabled);
   --newtone-checkbox-group-box-fill: var(--newtone-role-text-accent);
-  --newtone-checkbox-group-focus-ring: var(--newtone-role-text-accent);
+  --newtone-checkbox-group-focus-ring: var(--newtone-focus-focus-ring);
   --newtone-control-primary-rest-fill: transparent;
   --newtone-control-primary-rest-text: var(--newtone-color-contrast-system-neutral-45);
   --newtone-control-primary-rest-border: var(--newtone-color-contrast-system-accent-26);
@@ -15458,9 +15845,14 @@
   --newtone-file-field-button-disabled-text: var(--newtone-role-text-disabled);
   --newtone-file-field-button-disabled-border: var(--newtone-role-divider-secondary);
   --newtone-file-field-input-text: var(--newtone-role-text-secondary);
-  --newtone-file-field-focus-ring: var(--newtone-role-text-accent);
+  --newtone-file-field-focus-ring: var(--newtone-focus-focus-ring);
+  --newtone-focus-focus-ring: var(--newtone-color-contrast-system-support-44);
   --newtone-framed-icon-fill: var(--newtone-role-surface-secondary);
   --newtone-framed-icon-text: var(--newtone-role-text-accent);
+  --newtone-here-text: var(--newtone-color-contrast-system-support-44);
+  --newtone-here-border: var(--newtone-color-contrast-system-support-44);
+  --newtone-highlight-fill: var(--newtone-color-contrast-system-support-44);
+  --newtone-highlight-text: var(--newtone-color-system-neutral-0);
   --newtone-icon-link-rest-text: var(--newtone-role-text-secondary);
   --newtone-icon-link-hover-text: var(--newtone-role-text-accent);
   --newtone-icon-link-focus-ring: var(--newtone-color-contrast-system-neutral-50);
@@ -15478,6 +15870,7 @@
   --newtone-link-standalone-pressed-text: var(--newtone-color-contrast-system-neutral-50);
   --newtone-link-standalone-pressed-border: var(--newtone-color-contrast-system-neutral-50);
   --newtone-link-standalone-focus-ring: var(--newtone-color-contrast-system-neutral-50);
+  --newtone-link-plain-text: var(--newtone-color-contrast-system-support-44);
   --newtone-logo-primary-fill: var(--newtone-color-contrast-system-accent-50);
   --newtone-logo-primary-text: transparent;
   --newtone-logo-primary-border: transparent;
@@ -15522,6 +15915,8 @@
   --newtone-navbar-link-here-focus-ring: var(--newtone-color-contrast-system-neutral-50);
   --newtone-navbar-bar-fill: var(--newtone-color-contrast-system-accent-20);
   --newtone-navbar-bar-border: var(--newtone-role-divider-secondary);
+  --newtone-notification-fill: var(--newtone-color-contrast-system-support-44);
+  --newtone-notification-text: var(--newtone-role-surface-primary);
   --newtone-numbered-list-marker-text: var(--newtone-role-text-accent);
   --newtone-quick-action-rest-fill: var(--newtone-color-contrast-system-accent-20);
   --newtone-quick-action-rest-text: var(--newtone-color-contrast-system-neutral-48);
@@ -15544,6 +15939,9 @@
   --newtone-selection-fill: var(--newtone-color-contrast-system-accent-10);
   --newtone-selection-text: var(--newtone-color-system-neutral-50);
   --newtone-selection-border: transparent;
+  --newtone-selection-mark-fill: var(--newtone-color-contrast-system-support-44);
+  --newtone-selection-mark-text: var(--newtone-color-contrast-system-support-44);
+  --newtone-selection-mark-border: var(--newtone-color-contrast-system-support-44);
   --newtone-signage-neutral-fill: var(--newtone-color-contrast-system-neutral-42);
   --newtone-signage-neutral-text: var(--newtone-color-contrast-system-neutral-18);
   --newtone-signage-neutral-border: transparent;
@@ -15720,7 +16118,7 @@
   --newtone-checkbox-group-option-text: var(--newtone-role-text-primary);
   --newtone-checkbox-group-option-disabled-text: var(--newtone-role-text-disabled);
   --newtone-checkbox-group-box-fill: var(--newtone-role-text-accent);
-  --newtone-checkbox-group-focus-ring: var(--newtone-role-text-accent);
+  --newtone-checkbox-group-focus-ring: var(--newtone-focus-focus-ring);
   --newtone-control-primary-rest-fill: transparent;
   --newtone-control-primary-rest-text: var(--newtone-color-contrast-system-neutral-30);
   --newtone-control-primary-rest-border: var(--newtone-color-contrast-system-neutral-6);
@@ -15816,9 +16214,14 @@
   --newtone-file-field-button-disabled-text: var(--newtone-role-text-disabled);
   --newtone-file-field-button-disabled-border: var(--newtone-role-divider-secondary);
   --newtone-file-field-input-text: var(--newtone-role-text-secondary);
-  --newtone-file-field-focus-ring: var(--newtone-role-text-accent);
+  --newtone-file-field-focus-ring: var(--newtone-focus-focus-ring);
+  --newtone-focus-focus-ring: var(--newtone-color-contrast-system-accent-30);
   --newtone-framed-icon-fill: var(--newtone-role-surface-secondary);
   --newtone-framed-icon-text: var(--newtone-role-text-accent);
+  --newtone-here-text: var(--newtone-color-contrast-system-accent-30);
+  --newtone-here-border: var(--newtone-color-contrast-system-accent-30);
+  --newtone-highlight-fill: var(--newtone-color-contrast-system-accent-12);
+  --newtone-highlight-text: var(--newtone-color-system-neutral-50);
   --newtone-icon-link-rest-text: var(--newtone-role-text-secondary);
   --newtone-icon-link-hover-text: var(--newtone-role-text-accent);
   --newtone-icon-link-focus-ring: var(--newtone-color-contrast-system-accent-20);
@@ -15836,6 +16239,7 @@
   --newtone-link-standalone-pressed-text: var(--newtone-color-contrast-system-accent-36);
   --newtone-link-standalone-pressed-border: var(--newtone-color-contrast-system-accent-36);
   --newtone-link-standalone-focus-ring: var(--newtone-color-contrast-system-accent-20);
+  --newtone-link-plain-text: var(--newtone-color-contrast-system-accent-30);
   --newtone-logo-primary-fill: var(--newtone-color-contrast-system-neutral-46);
   --newtone-logo-primary-text: transparent;
   --newtone-logo-primary-border: transparent;
@@ -15880,6 +16284,8 @@
   --newtone-navbar-link-here-focus-ring: var(--newtone-color-contrast-system-accent-20);
   --newtone-navbar-bar-fill: var(--newtone-color-contrast-system-neutral-0);
   --newtone-navbar-bar-border: var(--newtone-role-divider-secondary);
+  --newtone-notification-fill: var(--newtone-color-contrast-system-accent-30);
+  --newtone-notification-text: var(--newtone-role-surface-primary);
   --newtone-numbered-list-marker-text: var(--newtone-role-text-accent);
   --newtone-quick-action-rest-fill: var(--newtone-color-contrast-system-neutral-0);
   --newtone-quick-action-rest-text: var(--newtone-color-contrast-system-neutral-40);
@@ -15902,6 +16308,9 @@
   --newtone-selection-fill: var(--newtone-color-contrast-system-accent-12);
   --newtone-selection-text: var(--newtone-color-system-neutral-50);
   --newtone-selection-border: transparent;
+  --newtone-selection-mark-fill: var(--newtone-color-contrast-system-accent-30);
+  --newtone-selection-mark-text: var(--newtone-color-contrast-system-accent-30);
+  --newtone-selection-mark-border: var(--newtone-color-contrast-system-accent-30);
   --newtone-signage-neutral-fill: var(--newtone-color-contrast-system-neutral-14);
   --newtone-signage-neutral-text: var(--newtone-color-contrast-system-neutral-38);
   --newtone-signage-neutral-border: transparent;
@@ -16078,7 +16487,7 @@
   --newtone-checkbox-group-option-text: var(--newtone-role-text-primary);
   --newtone-checkbox-group-option-disabled-text: var(--newtone-role-text-disabled);
   --newtone-checkbox-group-box-fill: var(--newtone-role-text-accent);
-  --newtone-checkbox-group-focus-ring: var(--newtone-role-text-accent);
+  --newtone-checkbox-group-focus-ring: var(--newtone-focus-focus-ring);
   --newtone-control-primary-rest-fill: transparent;
   --newtone-control-primary-rest-text: var(--newtone-color-contrast-system-neutral-32);
   --newtone-control-primary-rest-border: var(--newtone-color-contrast-system-neutral-8);
@@ -16174,9 +16583,14 @@
   --newtone-file-field-button-disabled-text: var(--newtone-role-text-disabled);
   --newtone-file-field-button-disabled-border: var(--newtone-role-divider-secondary);
   --newtone-file-field-input-text: var(--newtone-role-text-secondary);
-  --newtone-file-field-focus-ring: var(--newtone-role-text-accent);
+  --newtone-file-field-focus-ring: var(--newtone-focus-focus-ring);
+  --newtone-focus-focus-ring: var(--newtone-color-contrast-system-accent-32);
   --newtone-framed-icon-fill: var(--newtone-role-surface-secondary);
   --newtone-framed-icon-text: var(--newtone-role-text-accent);
+  --newtone-here-text: var(--newtone-color-contrast-system-accent-32);
+  --newtone-here-border: var(--newtone-color-contrast-system-accent-32);
+  --newtone-highlight-fill: var(--newtone-color-contrast-system-accent-14);
+  --newtone-highlight-text: var(--newtone-color-system-neutral-50);
   --newtone-icon-link-rest-text: var(--newtone-role-text-secondary);
   --newtone-icon-link-hover-text: var(--newtone-role-text-accent);
   --newtone-icon-link-focus-ring: var(--newtone-color-contrast-system-accent-22);
@@ -16194,6 +16608,7 @@
   --newtone-link-standalone-pressed-text: var(--newtone-color-contrast-system-accent-38);
   --newtone-link-standalone-pressed-border: var(--newtone-color-contrast-system-accent-38);
   --newtone-link-standalone-focus-ring: var(--newtone-color-contrast-system-accent-22);
+  --newtone-link-plain-text: var(--newtone-color-contrast-system-accent-32);
   --newtone-logo-primary-fill: var(--newtone-color-contrast-system-neutral-48);
   --newtone-logo-primary-text: transparent;
   --newtone-logo-primary-border: transparent;
@@ -16238,6 +16653,8 @@
   --newtone-navbar-link-here-focus-ring: var(--newtone-color-contrast-system-accent-22);
   --newtone-navbar-bar-fill: var(--newtone-color-contrast-system-neutral-2);
   --newtone-navbar-bar-border: var(--newtone-role-divider-secondary);
+  --newtone-notification-fill: var(--newtone-color-contrast-system-accent-32);
+  --newtone-notification-text: var(--newtone-role-surface-primary);
   --newtone-numbered-list-marker-text: var(--newtone-role-text-accent);
   --newtone-quick-action-rest-fill: var(--newtone-color-contrast-system-neutral-2);
   --newtone-quick-action-rest-text: var(--newtone-color-contrast-system-neutral-42);
@@ -16260,6 +16677,9 @@
   --newtone-selection-fill: var(--newtone-color-contrast-system-accent-14);
   --newtone-selection-text: var(--newtone-color-system-neutral-50);
   --newtone-selection-border: transparent;
+  --newtone-selection-mark-fill: var(--newtone-color-contrast-system-accent-32);
+  --newtone-selection-mark-text: var(--newtone-color-contrast-system-accent-32);
+  --newtone-selection-mark-border: var(--newtone-color-contrast-system-accent-32);
   --newtone-signage-neutral-fill: var(--newtone-color-contrast-system-neutral-16);
   --newtone-signage-neutral-text: var(--newtone-color-contrast-system-neutral-40);
   --newtone-signage-neutral-border: transparent;
@@ -16436,7 +16856,7 @@
   --newtone-checkbox-group-option-text: var(--newtone-role-text-primary);
   --newtone-checkbox-group-option-disabled-text: var(--newtone-role-text-disabled);
   --newtone-checkbox-group-box-fill: var(--newtone-role-text-accent);
-  --newtone-checkbox-group-focus-ring: var(--newtone-role-text-accent);
+  --newtone-checkbox-group-focus-ring: var(--newtone-focus-focus-ring);
   --newtone-control-primary-rest-fill: transparent;
   --newtone-control-primary-rest-text: var(--newtone-color-contrast-system-neutral-34);
   --newtone-control-primary-rest-border: var(--newtone-color-contrast-system-neutral-10);
@@ -16532,9 +16952,14 @@
   --newtone-file-field-button-disabled-text: var(--newtone-role-text-disabled);
   --newtone-file-field-button-disabled-border: var(--newtone-role-divider-secondary);
   --newtone-file-field-input-text: var(--newtone-role-text-secondary);
-  --newtone-file-field-focus-ring: var(--newtone-role-text-accent);
+  --newtone-file-field-focus-ring: var(--newtone-focus-focus-ring);
+  --newtone-focus-focus-ring: var(--newtone-color-contrast-system-accent-34);
   --newtone-framed-icon-fill: var(--newtone-role-surface-secondary);
   --newtone-framed-icon-text: var(--newtone-role-text-accent);
+  --newtone-here-text: var(--newtone-color-contrast-system-accent-34);
+  --newtone-here-border: var(--newtone-color-contrast-system-accent-34);
+  --newtone-highlight-fill: var(--newtone-color-contrast-system-accent-16);
+  --newtone-highlight-text: var(--newtone-color-system-neutral-50);
   --newtone-icon-link-rest-text: var(--newtone-role-text-secondary);
   --newtone-icon-link-hover-text: var(--newtone-role-text-accent);
   --newtone-icon-link-focus-ring: var(--newtone-color-contrast-system-accent-24);
@@ -16552,6 +16977,7 @@
   --newtone-link-standalone-pressed-text: var(--newtone-color-contrast-system-accent-40);
   --newtone-link-standalone-pressed-border: var(--newtone-color-contrast-system-accent-40);
   --newtone-link-standalone-focus-ring: var(--newtone-color-contrast-system-accent-24);
+  --newtone-link-plain-text: var(--newtone-color-contrast-system-accent-34);
   --newtone-logo-primary-fill: var(--newtone-color-contrast-system-neutral-50);
   --newtone-logo-primary-text: transparent;
   --newtone-logo-primary-border: transparent;
@@ -16596,6 +17022,8 @@
   --newtone-navbar-link-here-focus-ring: var(--newtone-color-contrast-system-accent-24);
   --newtone-navbar-bar-fill: var(--newtone-color-contrast-system-neutral-4);
   --newtone-navbar-bar-border: var(--newtone-role-divider-secondary);
+  --newtone-notification-fill: var(--newtone-color-contrast-system-accent-34);
+  --newtone-notification-text: var(--newtone-role-surface-primary);
   --newtone-numbered-list-marker-text: var(--newtone-role-text-accent);
   --newtone-quick-action-rest-fill: var(--newtone-color-contrast-system-neutral-4);
   --newtone-quick-action-rest-text: var(--newtone-color-contrast-system-neutral-44);
@@ -16618,6 +17046,9 @@
   --newtone-selection-fill: var(--newtone-color-contrast-system-accent-16);
   --newtone-selection-text: var(--newtone-color-system-neutral-50);
   --newtone-selection-border: transparent;
+  --newtone-selection-mark-fill: var(--newtone-color-contrast-system-accent-34);
+  --newtone-selection-mark-text: var(--newtone-color-contrast-system-accent-34);
+  --newtone-selection-mark-border: var(--newtone-color-contrast-system-accent-34);
   --newtone-signage-neutral-fill: var(--newtone-color-contrast-system-neutral-18);
   --newtone-signage-neutral-text: var(--newtone-color-contrast-system-neutral-42);
   --newtone-signage-neutral-border: transparent;

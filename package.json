@@ -12,15 +12,15 @@
     "load-content": "node --env-file-if-exists=.env.local scripts/load-content.mjs"
   },
   "dependencies": {
-    "@newtone-dev/ui-react-web": "0.48.0",
+    "@newtone-dev/ui-react-web": "0.59.0",
     "@supabase/supabase-js": "^2.118.0",
-    "next": "^16.4.2",
+    "next": "^16.4.6",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
     "server-only": "^0.0.1"
   },
   "devDependencies": {
-    "@newtone-dev/ui-tokens": "0.47.0",
+    "@newtone-dev/ui-tokens": "0.49.0",
     "@types/node": "^22.10.0",
     "@types/react": "^19.2.0",
     "@types/react-dom": "^19.2.0",
